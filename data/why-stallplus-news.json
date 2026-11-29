@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:31:17.618Z",
+  "updatedAt": "2026-11-29T19:54:47.815Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,7 +13,7 @@
   "reviewSummary": {
     "published": 1,
     "pending": 0,
-    "rejected": 69,
+    "rejected": 66,
     "carriedForward": 1
   },
   "categoryCounts": [
