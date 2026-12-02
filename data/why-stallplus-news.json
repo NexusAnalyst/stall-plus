@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:59:47.665Z",
+  "updatedAt": "2026-12-02T10:04:20.760Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,7 +13,7 @@
   "reviewSummary": {
     "published": 0,
     "pending": 1,
-    "rejected": 62,
+    "rejected": 68,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -56,13 +56,13 @@
   "articles": [],
   "pendingReview": [
     {
-      "provider": "NewsData.io",
+      "provider": "NewsAPI.org",
       "title": "Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket",
-      "description": "A hidden camera installed by the family of a 77-year-old dementia patient captured a nursing home worker kicking him while he lay on the floor of his room and then yanking his blanket away at Golden Age Healthcare and Rehabilitation Center in Denham Springs, Louisiana. The post Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket appeared first on The Gateway Pundit.",
+      "description": "A hidden camera installed by the family of a 77-year-old dementia patient captured a nursing home worker kicking him while he lay on the floor of his room and then yanking his blanket away at Golden Age Healthcare and Rehabilitation Center in Denham Springs, …",
       "url": "https://www.thegatewaypundit.com/2026/11/shocking-hidden-camera-video-shows-deranged-louisiana-nursing/",
-      "source": "Thegatewaypundit",
+      "source": "Thegatewaypundit.com",
       "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/11/r-2026-11-28t230729.621-1200x630.jpg",
-      "publishedAt": "2026-11-29 14:15:12",
+      "publishedAt": "2026-11-29T14:15:12Z",
       "category": "Hidden Cameras in Public Spaces",
       "categoryId": "hidden-cameras",
       "priority": 3,
@@ -75,7 +75,7 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-01T00:59:47.665Z"
+      "flaggedAt": "2026-12-02T10:04:20.760Z"
     }
   ]
 }
