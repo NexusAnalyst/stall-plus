@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:04:20.760Z",
+  "updatedAt": "2026-12-03T14:26:30.521Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,8 +12,8 @@
   },
   "reviewSummary": {
     "published": 0,
-    "pending": 1,
-    "rejected": 68,
+    "pending": 5,
+    "rejected": 62,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -56,6 +56,71 @@
   "articles": [],
   "pendingReview": [
     {
+      "provider": "NewsAPI.ai",
+      "title": "Green Bay Man Sentenced to 15 Years in Federal Prison for Secretly Recording a Child Using the Bathroom",
+      "description": "Brad D. Schimel, First Assistant United States Attorney for the Eastern District of Wisconsin, announced that on November 24, 2026, United States District Court Judge Byron B. Conway sentenced Nicholas J. Konyn (age 38) to 15 years' imprisonment, followed by ten years of supervised release, for secretly installing a camera in friend's home to record a child using the bathroom. According to court records, the investigation began in 2023 after the Appleton Police Department received CyberTip reports indicating that child sexual abuse material (\"CSAM\") had been uploaded to a Google account associated with Konyn. Through their investigation, law enforcement discovered hidden camera recordings depicting a young girl in a bathroom. The videos, which were recorded in 2016 and 2017, also showed Konyn setting up the recording device. At the time, investigators were unable to identify either the child depicted in the recordings or the location where the videos were made. After more than two years of investigative work, law enforcement identified the victim in November 2025 with assistance from the Mid-States Organized Crime Information Center (MOCIC). The victim later confirmed that the recordings were made at her father's residence in Green Bay when she was approximately 10 years old. Konyn was her father's friend. Konyn was charged with several offenses and entered a guilty plea to attempted child enticement. At sentencing, Judge Conway noted that the offense occurred in the bathroom of the victim's own home, one of the few places where a child should be able to expect complete privacy and security. Judge Conway also recognized the perseverance of investigators who continued pursuing the case until the victim was identified. \"This defendant was already required to register as a sex offender when he repeatedly took surreptitious nude videos of his friend's elementary school-aged daughter,\" said First Assistant U.S. Attorney Brad Schimel. \"The only way to be safe from this dangerous predator is to lock him up. Thanks to outstanding work by the Appleton Police Department, this defendant will be in prison for a very long time.\" \"This case is a powerful example of the perseverance, dedication, and commitment our investigators bring to protecting the most vulnerable members of our community. What began as an investigation involving unidentified recordings evolved into a multi-year effort to identify a child victim and bring accountability to the individual responsible\", stated Chief of Police Polly Olson of the Appleton Police Department. \"Our investigator never lost sight of the fact that behind the evidence was a child who deserved answers and justice. I am incredibly proud of the Appleton Police Department members who remained committed to this investigation and grateful for the assistance of our law enforcement partners. Their work reflects our responsibility to advocate for victims, pursue justice, and ensure that those who exploit children are held accountable.\" This case was investigated by the Appleton Police Department. It was prosecuted by Assistant United States Attorney Alex Duros.",
+      "url": "https://urbanmilwaukee.com/pressrelease/green-bay-man-sentenced-to-15-years-in-federal-prison-for-secretly-recording-a-child-using-the-bathroom/",
+      "source": "Urban Milwaukee",
+      "image": "https://urbanmilwaukee.com/wp-content/uploads/2021/07/U.S.-DOJ.png",
+      "publishedAt": "2026-12-03T12:08:10Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 60,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Green Bay Man Sentenced to 15 Years in Federal Prison for Secretly Recording a Child Using the Bathroom\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-03T14:26:30.521Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Green Bay man sentenced to 15 years for secretly recording child in bathroom",
+      "description": "GREEN BAY, Wis. (WBAY) - A Green Bay man was sentenced to 15 years in federal prison for secretly installing a camera in friend's home to record a child using the bathroom. Nicholas J. Konyn, 38, entered a guilty plea to attempted child enticement and was sentenced in federal court on November 24, according to the U.S. Attorney's Office in the Eastern District of Wisconsin. According to court records, the investigation began in 2023 after Appleton Police received CyberTip reports indicating that child sexual abuse material (\"CSAM\") had been uploaded to a Google account associated with Konyn. Investigators found hidden camera recordings depicting a young girl in a bathroom. According to the U.S. Attorney's Office, the videos were recorded in 2016 and 2017 and showed Konyn setting up the recording device. For two years, investigators couldn't identify the child in the video nor the location where the videos were recorded. Law enforcement identified the victim in November 2025 with assistance from the Mid-States Organized Crime Information Center (MOCIC). The victim later confirmed that the recordings were made at her father's residence in Green Bay when she was around 10 years old. Konyn was her father's friend. Konyn was charged with several offenses and entered a guilty plea. At sentencing, Judge Byron Conway noted that the offense occurred in the bathroom of the victim's own home, one of the few places where a child should be able to expect complete privacy and security. Konyn prison sentence is also followed by ten years of supervised release.",
+      "url": "https://www.wbay.com/2026/12/02/green-bay-man-sentenced-15-years-secretly-recording-child-bathroom/",
+      "source": "https://www.wbay.com",
+      "image": "https://gray-wbay-prod.gtv-cdn.com/resizer/v2/HJ5QPHUAOJD7BMITT3LJX2FU5U.jpg?auth=920eeeb3e7eb6508325fe02bf5c476f1774df7bb9e2a635694fabc5f0f6a507b&width=1200&height=600&smart=true",
+      "publishedAt": "2026-12-02T21:48:34Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 60,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Green Bay man sentenced to 15 years for secretly recording child in bathroom\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-03T14:26:30.521Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Green Bay man sentenced for recording child in bathroom",
+      "description": "(WTAQ-WLUK) -- A Green Bay man has been sentenced to federal prison for secretly installing a camera in a friend's house to record a child using the bathroom. Nicholas J. Konyn, 38, was sentenced to 15 years in prison, followed by 10 years' extended supervision. Prosecutors say the investigation began in 2023 when Appleton police received online tips indicating that child sexual abuse material had been uploaded to a Google account associated with Konyn. Investigation revealed hidden camera recordings of a young girl in a bathroom. They were recorded in 2016 and 2017, and also showed Konyn setting up the device. Police continued to investigate for two years to track down the victim and the location where the videos were recorded. The victim later confirmed the location and said she was about 10 years old when the videos were taken. Konyn, who was already required to register as a sex offender, pleaded guilty to attempted child enticement. \"The only way to be safe from this dangerous predator is to lock him up,\" First Assistant U.S. Attorney Brad Schimel said in a statement. \"Thanks to outstanding work by the Appleton Police Department, this defendant will be in prison for a very long time.\" \"This case is a powerful example of the perseverance, dedication, and commitment our investigators bring to protecting the most vulnerable members of our community. What began as an investigation involving unidentified recordings evolved into a multi-year effort to identify a child victim and bring accountability to the individual responsible\", Appleton Police Chief Polly Olson said in a statement. \"Our investigator never lost sight of the fact that behind the evidence was a child who deserved answers and justice. I am incredibly proud of the Appleton Police Department members who remained committed to this investigation and grateful for the assistance of our law enforcement partners. Their work reflects our responsibility to advocate for victims, pursue justice, and ensure that those who exploit children are held accountable.\"",
+      "url": "https://wixx.com/2026/12/02/green-bay-man-sentenced-for-recording-child-in-bathroom/",
+      "source": "101 WIXX | Your Hit Music Station",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2499/files/2026/12/screenshot-2026-12-02-164115.png",
+      "publishedAt": "2026-12-02T22:41:46Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Green Bay man sentenced for recording child in bathroom\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-03T14:26:30.521Z"
+    },
+    {
       "provider": "NewsAPI.org",
       "title": "Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket",
       "description": "A hidden camera installed by the family of a 77-year-old dementia patient captured a nursing home worker kicking him while he lay on the floor of his room and then yanking his blanket away at Golden Age Healthcare and Rehabilitation Center in Denham Springs, …",
@@ -75,7 +140,29 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-02T10:04:20.760Z"
+      "flaggedAt": "2026-12-03T14:26:30.521Z"
+    },
+    {
+      "provider": "NewsData.io",
+      "title": "Green Bay man sentenced to federal prison for secretly recording child",
+      "description": "Nicholas Konyn, 38, will spend over a decade in federal prison after an investigation revealed he secretly recorded a child using the bathroom.",
+      "url": "https://www.greenbaypressgazette.com/story/news/crime/2026/12/02/green-bay-man-sentenced-to-federal-prison-after-appleton-police-investigation/93058314007/",
+      "source": "Green Bay Press-gazette",
+      "image": "https://www.gannett-cdn.com/authoring/authoring-images/2025/08/22/PGRB/85776912007-gpg-gb-fed-court-072825-sk-23.jpg",
+      "publishedAt": "2026-12-02 22:41:57",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Green Bay man sentenced to federal prison for secretly recording child\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-03T14:26:30.521Z"
     }
   ]
 }
