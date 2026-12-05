@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:17:14.694Z",
+  "updatedAt": "2026-12-05T19:51:51.036Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -11,16 +11,16 @@
     "errors": []
   },
   "reviewSummary": {
-    "published": 1,
-    "pending": 4,
-    "rejected": 64,
-    "carriedForward": 0
+    "published": 2,
+    "pending": 3,
+    "rejected": 66,
+    "carriedForward": 1
   },
   "categoryCounts": [
     {
       "id": "bathroom-peeping",
       "label": "Bathroom Peeping / Voyeurism Incidents",
-      "count": 0
+      "count": 1
     },
     {
       "id": "dorm-privacy",
@@ -56,6 +56,28 @@
   "articles": [
     {
       "provider": "NewsAPI.ai",
+      "title": "4 Things to Know | Lake Station man charged with secretly recording teen in shower",
+      "description": "Police say a Lake Station man's wife discovered a video of a teenage girl on his cellphone and later reported it to authorities. * Felony charge: Marc Fontanez, 24, of Lake Station, faces a felony voyeurism charge for allegedly secretly recording a 15-year-old girl in the shower at his Porter County home. * Alleged recording: According to a charging document, Fontanez concealed a recording device in the bathroom while the girl was visiting his home in December 2022. * Discovery and reporting: Fontanez's wife discovered the video on his cellphone, deleted it and later informed family members and police. Authorities said they learned of the allegation in October. * Reported admission: According to police, Fontanez told his wife and a church pastor he was struggling with a pornography addiction and expressed regret over his actions.",
+      "url": "https://nwitimes.com/news/local/article_5958ca08-0105-4be6-b773-bc898eea5dbf.html",
+      "source": "nwitimes.com",
+      "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/5/95/5958ca08-0105-4be6-b773-bc898eea5dbf/6b13725a065d9.preview.webp?crop=1017%2C534%2C91%2C0&resize=438%2C230&order=crop%2Cresize",
+      "publishedAt": "2026-12-05T10:15:00Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 80,
+      "confidenceLabel": "high",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
+      ],
+      "stallplusAngle": "Visible stall gaps turn routine restroom use into a privacy risk. \"4 Things to Know | Lake Station man charged with secretly recording teen in shower\" supports messaging around dignity, sightline coverage, and practical restroom upgrades without renovation work."
+    },
+    {
+      "provider": "NewsAPI.ai",
       "title": "Two women settle WVSP hidden camera suits for $1M each",
       "description": "CHARLESTON - Two women who sued the West Virginia State Police over a hidden camera in the State Police Academy's women's locker room have each settled their lawsuits for $1 million. Attorney John-Mark Atkinson said the women, including longtime State Trooper Talia Divita, reached the settlements in Kanawha Circuit Court in April but waited to announce them until the other lawsuits tied to the camera were resolved. Divita has been a trooper since January 2003. Another woman, whose name was not given, filed suit in February 2024, according to the station. The lawsuits allege that a camera aimed at the academy's showers in Institute recorded women as they changed and showered without their knowledge or consent. Atkinson said the recordings were viewed by at least three male State Police members, and the lawsuit alleges they were stored on a thumb drive. \"The West Virginia State Police showed a blatant disregard for the rights of these women,\" Atkinson said in a news release. \"No woman should have to worry about being recorded in a workplace locker room, especially on state-owned property.\" He said high-ranking State Police leaders knew about the recordings and the destruction of evidence \"and did nothing.\" The camera surfaced in February 2023, when an anonymous letter to then-Gov. Jim Justice described recording devices in the locker room. The letter was later revealed to have come from former State Police Cpl. Joseph Comer. A separate lawsuit alleged that the now-deceased 1st Sgt. Joseph Portaro placed the camera. The lawsuit claims that by 2020 the State Police superintendent knew about the recordings and the destruction of evidence, and that no one who viewed or destroyed them was disciplined. The news release says high-ranking officials later destroyed the thumb drive. The State Police declined to comment on the settlements. The settlements follow the Sept. 16 approval by Kanawha Circuit Judge Kenneth Ballard of a $9.1 million class-action settlement. The class included women who used the academy's locker room or bathroom facilities between Jan. 1, 2015, and March 20, 2023, and were exposed to a hidden camera. The litigation grew to include more than 80 related individual lawsuits and that Ballard also approved settlements of more than 40 individual cases that day. The class settlement also requires nonmonetary steps to improve security at the academy. Comer has a separate lawsuit pending against the State Police, claiming he was retaliated against for reporting the matter to Justice.",
       "url": "https://www.legalnewsline.com/west-virginia-record/two-women-settle-wvsp-hidden-camera-suits-for-1m-each/article_801d19f6-af08-41c4-a3eb-3d856b6d5088.html",
@@ -78,80 +100,16 @@
   ],
   "pendingReview": [
     {
-      "provider": "NewsAPI.ai",
-      "title": "Former Grayson County coach's alleged voyeurism involving children dates back years, police say",
-      "description": "LEITCHFIELD, Ky. (WDRB+WAVE) -- A former Grayson County softball coach accused of child sex crimes had allegedly been recording victims for years before a camera was discovered inside a girls' bathroom at the school's softball complex. Bret Glutting, 39, was indicted Thursday on 16 charges, including promoting a minor in sex performance, tampering with physical evidence, possession of methamphetamine, 11 counts of voyeurism and failure to report child neglect. During a news conference Friday morning, interim Leitchfield Police Chief Ian Renfrow confirmed the camera discovered by middle school softball players in September in the girls' bathroom belonged to Glutting. Renfrow said he believed Glutting destroyed and disposed of the camera before police \"had any knowledge of this incident.\" The camera has not been recovered. However, multiple search warrants uncovered photos, videos and other electronic devices containing evidence of alleged crimes dating back to July of 2023. Renfrow said many of the voyeurism charges -- along with the promoting a minor in sex performance charge -- stemmed from \"a string of incidents\" that extended beyond school grounds. \"Some of these charges specifically did not take place in a public bathroom anywhere in Leitchfield, anywhere else in Grayson County,\" he said. Renfrow did not clarify the details of those incidents or where they specifically took place, but said the public \"doesn't need to worry\" about there being other cameras out there. \"I don't feel like the public has any reason to be concerned about whether they're on a video, unless we come to them and tell them 'you're on a video.' And we have notified those victims,\" Renfrow said. Police believe the camera at the softball complex was only there for a few days, though investigators haven't confirmed an exact timeline. Glutting was fired from his position as assistant softball coach shortly after the camera was discovered. High School head softball coach Tasha Alexander later resigned. Renfrow said he does not believe there will be any more arrests, and that Alexander was \"fully vetted\" and cleared of any \"malicious intent.\" Alexander believed Glutting had turned the camera over to her when he hadn't actually done so. \"Truthfully, I would add that she was played in this situation by the suspect,\" Renfrow said. Police have identified multiple victims, including minors, and are notifying families directly. Renfrow said police have not found evidence Glutting had any \"physical contact\" with victims, but made it clear investigators were still digging through the evidence. \"I will also add that this investigation is far from over,\" Renfrow said. \"We got to the point where we could charge someone this week and we are glad to be there, but there is mountains of data to continue to go through and we could potentially be identifying more victims in the months to come.\" Renfrow praised the work of the department's two school resource officers and lead detective, who he said had \"put in hundreds of hours\" into the investigation. He said the school resource officers in particular built \"invaluable\" relationships with the students they talked to. \"It is unbelievable to know we had so many middle school-aged kids being interviewed by police,\" he said. \"That's what we're relying on. When adults do something to make it to where we can't trust them, we rely on those kids.\" Glutting has been involved in Grayson County's recreational and youth sports leagues for several years, Renfrow said. More than anything else, Renfrow said he and investigators are focused on the victims and the community. \"Whether they were on a camera or not, they found out last night their most trusted, most beloved softball coach was a suspect in this type of activity,\" Renfrow said. \"They're crushed today. They've gone through a trauma that I've never lived through or that I don't understand understand. We need to get them the services they need if they need them.\" Glutting's bond was set at $1 million. His first court appearance is scheduled for Dec. 15. Grayson County Schools did not immediately respond to a request for comment.",
-      "url": "https://www.wdrbwave.com/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
-      "source": "https://www.wdrbwave.com",
-      "image": "https://gray-wave-prod.gtv-cdn.com/resizer/v2/LSHFMYTJBVHTHDQSFEGBGV3KDE.png?auth=d4a45354ddc640ef3fdb7d0f056b90c078208da63db4ec46b76f0b5c0e55cda0&width=1200&height=600&smart=true",
-      "publishedAt": "2026-12-04T19:55:54Z",
+      "provider": "NewsData.io",
+      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
+      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
+      "url": "https://www.kptv.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
+      "source": "Kptv Fox 12",
+      "image": "https://gray-kptv-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
+      "publishedAt": "2026-12-04 23:00:00",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
-      "confidence": 60,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "primary topic in title",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach's alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-04T20:17:14.694Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "Man charged with filming 15-year-old girl in shower at his Porter County home",
-      "description": "A 24-year-old man faces a felony charge of secretly filming a 15-year-old girl in a shower while she was visiting his Porter County home. The video was discovered by his wife and the accused, Marc Fontanez, now of Lake Station, allegedly revealed to her and a church pastor that he was struggling with an addiction to pornography, according to Porter County police. Fontanez is charged with a criminal count of voyeurism. Police say they were notified of the accusation in October even though the offense in question occurred in December 2022. The girl in question was visiting the home of Fontanez at the time and upon learning she intended to take a shower, he allegedly placed a pen-shaped video recording device in the bathroom ahead of her and made a recording, according to a charging document. His wife discovered the video on his cell phone, deleted it and later shared the information with family and police, records show. \"Marc said what he did was disgusting and was a horrible choice he made in the moment,\" according to police. Bob Kasarda Porter/LaPorte County Courts and Social Justice Reporter",
-      "url": "https://nwitimes.com/news/local/crime-courts/article_7270a2cc-c4da-49d9-962e-825bb9f63c48.html",
-      "source": "nwitimes.com",
-      "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/7/27/7270a2cc-c4da-49d9-962e-825bb9f63c48/6b12f72bc75d8.preview.jpg?crop=1017%2C534%2C91%2C0&resize=438%2C230&order=crop%2Cresize",
-      "publishedAt": "2026-12-04T18:00:00Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 50,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Man charged with filming 15-year-old girl in shower at his Porter County home\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-04T20:17:14.694Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "Suspect in Grayson County school bathroom camera incident identified, faces $1M bond",
-      "description": "A man arrested in connection with a camera found inside a bathroom at Grayson County High School is facing more than a dozen charges and a $1 million bond. Court records identify the suspect as 39-year-old Bret Glutting. He appeared in court Friday morning, where his bond was set at $1 million. According to court records, Glutting is charges with 11 counts of voyeurism, tampering with physical evidence, possession of a controlled substance (methamphetamine), and failure to report child abuse or neglect. The case stems from an investigation that began in mid-September after a camera was found inside a restroom at the school's softball complex. According to Leitchfield police, a group of middle school softball players discovered the device and reported it to one of their coaches. The device was removed, and a school resource officer began an investigation. Police said they were not made aware of the incident until a concerned parent came forward with information. Investigators later learned the device may have been in the possession of a member of the coaching staff. Police said they had not recovered the camera at the time of their initial investigation. About a week after the camera was initially discovered, Leitchfield police searched a home connected to a person of interest in the investigation. Police did not release additional details about that person at the time. The judge ordered Glutting to not use any drugs or alcohol, commit any new offenses, possess guns or other weapons, and to follow a court-ordered curfew. An indictment was filed Friday, but a judge issued an order sealing it, which means there's not much information available surrounding the case or how investigators settled on the charges against Glutting. We're expected to learn more about the case at noon ET on Friday. Glutting is set to appear back in court later this month, where he will be formally arraigned.",
-      "url": "https://www.wlky.com/article/grayson-co-school-bathroom-camera-suspect-bret-glutting/74613612",
-      "source": "WLKY",
-      "image": "https://kubrick.htvapps.com/htv-prod/images/6b84326b-14d5-4f7c-b937-9067eaf44819.jpg?crop=1.00xw%3A0.753xh%3B0%2C0.104xh&resize=640%3A*",
-      "publishedAt": "2026-12-04T16:23:00Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 50,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Suspect in Grayson County school bathroom camera incident identified, faces $1M bond\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-04T20:17:14.694Z"
-    },
-    {
-      "provider": "NewsAPI.org",
-      "title": "Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket",
-      "description": "A hidden camera installed by the family of a 77-year-old dementia patient captured a nursing home worker kicking him while he lay on the floor of his room and then yanking his blanket away at Golden Age Healthcare and Rehabilitation Center in Denham Springs, …",
-      "url": "https://www.thegatewaypundit.com/2026/11/shocking-hidden-camera-video-shows-deranged-louisiana-nursing/",
-      "source": "Thegatewaypundit.com",
-      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/11/r-2026-11-28t230729.621-1200x630.jpg",
-      "publishedAt": "2026-11-29T14:15:12Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
       "confidence": 45,
       "confidenceLabel": "medium",
       "matchReasons": [
@@ -160,8 +118,52 @@
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Sickening Hidden Camera Video Shows Deranged Louisiana Nursing Home Worker Kicking 77-Year-Old Former Music Hall of Fame President with Dementia, Ripping Away His Blanket\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-04T20:17:14.694Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-05T19:51:51.036Z"
+    },
+    {
+      "provider": "NewsData.io",
+      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
+      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
+      "url": "https://www.kctv5.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
+      "source": "Kctv5 News",
+      "image": "https://gray-kctv-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
+      "publishedAt": "2026-12-04 23:00:00",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-05T19:51:51.036Z"
+    },
+    {
+      "provider": "NewsData.io",
+      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
+      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
+      "url": "https://www.wlox.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
+      "source": "Wlox News",
+      "image": "https://gray-wlox-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
+      "publishedAt": "2026-12-04 23:00:00",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-05T19:51:51.036Z"
     }
   ]
 }
