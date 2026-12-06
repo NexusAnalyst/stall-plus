@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:51:51.036Z",
+  "updatedAt": "2026-12-06T19:51:24.797Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,8 +13,8 @@
   "reviewSummary": {
     "published": 2,
     "pending": 3,
-    "rejected": 66,
-    "carriedForward": 1
+    "rejected": 63,
+    "carriedForward": 2
   },
   "categoryCounts": [
     {
@@ -100,70 +100,69 @@
   ],
   "pendingReview": [
     {
-      "provider": "NewsData.io",
-      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
-      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
-      "url": "https://www.kptv.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
-      "source": "Kptv Fox 12",
-      "image": "https://gray-kptv-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
-      "publishedAt": "2026-12-04 23:00:00",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 45,
+      "provider": "NewsAPI.ai",
+      "title": "America's return-to-office battle reaches the bathroom",
+      "description": "From floor-to-ceiling stalls and marble floors to selfie-friendly mirrors and sewing kits, New York's biggest companies are spending heavily on restrooms as competition for premium office space intensifies For Israeli visitors to the United States, one of the more puzzling features of American life can be found behind a public restroom door. In a country where personal space is highly valued, bathroom stall doors often end about a foot above the floor, with gaps on either side that can lead to awkward eye contact with someone waiting outside. Checking whether a stall is occupied requires little more than a glance at someone's shoes. But a quiet revolution is underway, at least in Manhattan's most expensive office towers. Major technology, financial and consulting firms are spending increasingly large sums to transform workplace restrooms into spaces resembling those of five-star hotels. After years of trying to entice employees back to the office with free cappuccinos, yoga classes, pool tables and subsidized meals, employers are turning their attention to a place where even the most dedicated workers prefer not to be disturbed. Selfies, marble and sewing kits The new stalls, known in the American design industry as European-style partitions, are fully or nearly fully enclosed. Some offices have replaced traditional rows of stalls with individual restrooms, installed expensive stone finishes and added soothing background music. Mirrors are also receiving greater attention from architects. Known among TikTok users as \"fit check mirrors,\" the full-length mirrors allow employees to examine their outfits from head to toe and take flattering selfies before their next meeting. Even the amenities available beside the sinks have been upgraded. Alongside soap and hand lotion, some offices provide lint rollers, stain-removal pens for coffee and food spills and miniature sewing kits for employees who lose a jacket button during the workday. New York office designers say some of the inspiration comes from the city's upscale restaurants, where a visit to the restroom is considered part of the dining experience customers are paying for. Manhattan's battle for office tenants There are no comprehensive industry figures separating restroom spending from overall office renovation costs. But Jamie Hodari, chief commercial officer of commercial real estate giant CBRE, estimates that while companies are spending about 15% more on office buildouts, spending on restrooms alone may have increased by about 30%. At one Midtown Manhattan office project, Hodari said, the investment in stone finishes in the restrooms was so extravagant that even he struggled to estimate its cost. The economics behind the trend are reflected in Manhattan's commercial real estate market. In 2025, Manhattan recorded 313 office leases with starting rents of at least $100 per square foot annually, up from 212 the previous year. Deals in the most sought-after buildings are exceeding $300 per square foot. At that rate, a company leasing approximately 10,760 square feet would pay more than $3.2 million annually in rent alone, before purchasing a single desk. The recovery in Manhattan's office market continued in 2026. According to commercial real estate firm Colliers, office leasing activity increased 11% in the first 10 months of the year compared with the same period in 2025. By November, asking rents had surpassed pre-pandemic levels and were approaching a record high. But demand is not evenly distributed across the market. Owners of older buildings face growing competition from a new generation of office towers offering tenants an extensive range of amenities. At the renovated PENN 2 office tower above Penn Station in Midtown Manhattan, tenants have access to a rooftop bar, grilling facilities, gardens with panoramic city views and a steakhouse near the lobby. An extensive renovation of the building's restrooms included the installation of about 2,000 black partitions, oak-finished ceilings, large gray tiles, stainless steel fixtures and illuminated mirrors. Companies leasing space in the complex include Morgan Stanley, Cisco and Universal Music. At the historic Lever House on Park Avenue, which underwent a $100 million renovation, restrooms resemble bathrooms in boutique hotel suites. Deep green tiles cover the walls and floors, sculpted stone sinks stand as freestanding fixtures and octagonal mirrors complete the design. On the building's third floor, employees also have access to concierge services, showers, personal fitness training and catering from upscale Italian restaurant group Sant Ambroeus. At the new tower at 520 Fifth Avenue, restroom design was entrusted to British interior designer Vicky Charles, whose clients include David and Victoria Beckham, George and Amal Clooney and singer Harry Styles. Charles, who spent about two decades overseeing design for the luxury private members' club chain Soho House, designed four to six private restrooms on each office floor, featuring marble floors and decorative wall finishes. Office tenants are also offered access to a private club featuring a Turkish bath, sauna, podcast recording studio, golf simulators and even a room for longevity consultations. At the offices of investment giant Apollo Global Management on 57th Street near Central Park, restrooms received the same attention to detail as executive boardrooms. The design of the company's seven floors included floating marble staircases, leather-covered cabinet doors, Italian-made office partitions and a conference table accommodating 100 people. A British partition manufacturer supplied full-height restroom stalls with a gray wood-effect finish, replacing traditional American-style partitions. Why American bathroom stalls have gaps The reasons American public restrooms have traditionally featured short partitions and doors with substantial gaps are largely economic and practical. Shorter partitions are relatively inexpensive to manufacture and install, make floors easier to clean and allow air to circulate between stalls. Federal accessibility standards require at least 9 inches of toe clearance beneath the front partition and at least one side partition in certain wheelchair-accessible stalls. However, those requirements can be waived when the stall's dimensions meet specified criteria. Accessibility regulations do not require the gaps along the sides of stall doors. Americans themselves appear to have little affection for the traditional design. In a survey conducted this year by Bradley, a manufacturer of commercial restroom equipment, nearly 70% of respondents said they wanted greater privacy in public restrooms, while 52% wanted the gaps around stall doors eliminated. What was once a largely unquestioned American construction standard is becoming a business opportunity for partition manufacturers, architects and renovation contractors. Fifteen minutes away from the boss The growing investment in employee privacy comes after years in which many companies spent money eliminating it. Partitions between desks were removed to make way for open-plan workspaces, private offices disappeared and some workplaces adopted flexible seating arrangements that left employees without assigned desks. Workers looking to make a personal phone call, recover from a difficult meeting with their boss or simply spend a few minutes alone have increasingly had to search for a private space. Hodari believes that lack of privacy is another factor driving companies' newfound enthusiasm for upscale restrooms. He said it was somewhat sad that companies needed to spend so much money designing restrooms simply because employees had nowhere else to spend 15 minutes alone. In Manhattan in 2026, after years of investment aimed at encouraging employees to spend more time together at the office, one of the most sought-after workplace perks may be something remarkably simple: a door that closes completely.",
+      "url": "https://www.ynetnews.com/business/article/s1oec6glmx",
+      "source": "ynetnews",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/BkXz8cfe7l/BkXz8cfe7l_14_0_1365_769_0_large.jpg",
+      "publishedAt": "2026-12-06T12:37:27Z",
+      "category": "Viral Social Media About US Bathroom Stalls",
+      "categoryId": "viral-stall-gaps",
+      "priority": 5,
+      "confidence": 65,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (1 terms)",
+        "restroom context (5 terms)",
         "category terms (1)",
-        "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-05T19:51:51.036Z"
+      "stallplusAngle": "Flagged for review (restroom context (5 terms), category terms (1), published within 7 days). \"America's return-to-office battle reaches the bathroom\" may fit Viral Social Media About US Bathroom Stalls if restroom context is confirmed.",
+      "flaggedAt": "2026-12-06T19:51:24.797Z"
     },
     {
       "provider": "NewsData.io",
-      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
-      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
-      "url": "https://www.kctv5.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
-      "source": "Kctv5 News",
-      "image": "https://gray-kctv-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
-      "publishedAt": "2026-12-04 23:00:00",
+      "title": "4 Things to Know | Lake Station man charged with secretly recording teen in shower",
+      "description": "A Lake Station man faces a felony voyeurism charge after authorities say he secretly recorded a 15-year-old girl in the shower.",
+      "url": "https://nwitimes.com/news/local/article_5958ca08-0105-4be6-b773-bc898eea5dbf.html",
+      "source": "The Times Of Northwest Indiana | Breaking News | R",
+      "image": null,
+      "publishedAt": "2026-12-05 10:15:00",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
-      "confidence": 45,
+      "confidence": 65,
       "confidenceLabel": "medium",
       "matchReasons": [
         "restroom context (1 terms)",
-        "category terms (1)",
+        "category terms (2)",
         "primary topic in title",
-        "published within 7 days"
+        "published within 7 days",
+        "multiple category terms"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-05T19:51:51.036Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"4 Things to Know | Lake Station man charged with secretly recording teen in shower\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-06T19:51:24.797Z"
     },
     {
       "provider": "NewsData.io",
-      "title": "Former Grayson County coach’s alleged voyeurism involving children dates back years, police say",
-      "description": "Police said the alleged crimes extend beyond the camera found in the girls’ bathroom at the softball complex in September.",
-      "url": "https://www.wlox.com/video/2026/12/04/former-grayson-county-coachs-alleged-voyeurism-involving-children-dates-back-years-police-say/",
-      "source": "Wlox News",
-      "image": "https://gray-wlox-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-05-2026%2Ft_bfdb3a6e68fe4cedbf75904a3b5d13f8_name_Still1203_00007.png?auth=43b91c061db4fb9b93ba2c30783537b82a9472488f29efd8a0b5117243b70b49&width=1920&height=1080&smart=true",
-      "publishedAt": "2026-12-04 23:00:00",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 45,
+      "title": "2 final lawsuits over hidden academy camera push WVSP settlement total to $11M",
+      "description": "A statement released Dec. 3, 2023 announced the settlement of two lawsuits brought against the West Virginia State Police, closing out a series of related cases which have cost the state $11 million in total. According to the statement released by Charleston law firm Atkinson & Frampton, Talia Divita, a state trooper since 2003, and another unnamed woman filed lawsuits against the West Virginia State Police after a hidden camera was found in the women's locker room of the WVSP's training academy. Videos were taken of Divita and several other women changing clothes and showering from 2015-2017, according to Divita's complaint. The videos were shown to at least three male members of WVSP. Despite the superintendent of the West Virginia State Police having knowledge of the videos, no victims were notified of the recordings. The cases came about after an anonymous whistleblower sent a letter to former governor Jim Justice alleging several cases of misconduct by top WVSP officials, including destroying evidence of the locker room recordings.",
+      "url": "https://www.wvgazettemail.com/news/legal_affairs/2-final-lawsuits-over-hidden-academy-camera-push-wvsp-settlement-total-to-11m/article_c84521f5-47fe-4cc6-aa42-431250b2bd6b.html",
+      "source": "Charleston Gazette-mail",
+      "image": "https://bloximages.newyork1.vip.townnews.com/wvgazettemail.com/content/tncms/assets/v3/editorial/c/84/c84521f5-47fe-4cc6-aa42-431250b2bd6b/6b13398139dd7.preview.jpg?crop=1235%2C648%2C79%2C257&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-05 11:20:00",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (1 terms)",
+        "restroom context (2 terms)",
         "category terms (1)",
-        "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Former Grayson County coach’s alleged voyeurism involving children dates back years, police say\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-05T19:51:51.036Z"
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"2 final lawsuits over hidden academy camera push WVSP settlement total to $11M\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-06T19:51:24.797Z"
     }
   ]
 }
