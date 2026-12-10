@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:04:56.849Z",
+  "updatedAt": "2026-12-10T02:22:15.488Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,9 +12,9 @@
   },
   "reviewSummary": {
     "published": 4,
-    "pending": 1,
-    "rejected": 65,
-    "carriedForward": 2
+    "pending": 3,
+    "rejected": 67,
+    "carriedForward": 4
   },
   "categoryCounts": [
     {
@@ -143,25 +143,67 @@
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Caught on a hidden camera in the house she went to clean in Aydın! 1.5 million worth of jewelry missing",
-      "description": "In the Efeler district of Aydın, a homeowner who noticed that jewelry items were gradually disappearing suspected the woman who came to clean and installed a hidden camera in the house. After the theft was revealed by the camera footage, the woman, who was detained on suspicion of stealing jewelry worth approximately 1.5 million lira, was arrested. However, during searches at the suspect's home, the missing jewelry items could not be found. G.Y., who committed theft from a house he went to for cleaning in Aydın's Efeler district, was caught on a hidden camera installed by the homeowner. G.Y., who was detained on suspicion of stealing approximately 1.5 million lira worth of jewelry from the house, was arrested. PLACED A HIDDEN CAMERA IN THE HOUSE The incident occurred yesterday in Mimar Sinan Neighborhood of Efeler district. According to the allegation, homeowner S.A. noticed that the jewelry in the house had been diminishing over time. Suspecting the situation, S.A. began following G.Y., who had been coming to clean the house for some time, and installed a hidden camera in the house. Reviewing the hidden camera footage, S.A. identified the moments when G.Y., who came for cleaning, took the jewelry. Thereupon, S.A. filed a complaint with the police. THE JEWELRY COULD NOT BE FOUND Police teams, who launched an investigation upon the tip, detained G.Y. During searches at the suspect's home, the jewelry alleged to have been stolen could not be found. Following procedures at the police station, G.Y. was referred to the courthouse today and was arrested by the court he was brought before.",
-      "url": "https://en.haberler.com/caught-on-a-hidden-camera-in-the-house-she-went-to-2350865/",
-      "source": "Haberler.com",
-      "image": "https://foto.haberler.com/haber/2026/12/05/aydin-da-1-5-milyon-liralik-ziynet-esyasi-caldigi-20495053_8193_k.jpg",
-      "publishedAt": "2026-12-08T08:23:00Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 45,
+      "title": "Flight instructor found guilty of secretly recording women in Flint bathroom",
+      "description": "FLINT, MI - A former Flint-area aviation instructor was convicted by a Genesee County jury of secretly recording women in a private hangar at Flint Bishop Airport. McConiha, 29, was convicted on the following courts, Genesee County Prosecutor David Leyton confirmed: * Two counts of aggravated child sexually abusive activity * Two counts aggravated possession of child sexually abusive material * Four counts of surveilling an unclothed person * Four counts of capturing/distributing an image of an unclothed person McConiha was accused of installing a hidden camera in a unisex bathroom used by students at Crosswinds Aviation, a private hangar leased by the flight school at Bishop Airport. \"We took this case all the way to trial because we believed in our victims,\" Leyton said. \"We knew they had been violated. We knew their privacy had been invaded. We knew they wanted this man prosecuted to the fullest extent of the law. And so we stood shoulder to shoulder with them to make that happen.\" The images were allegedly captured in 2021, when McConiha was the school's lead instructor, according to court records. The case was previously headed toward sentencing after McConiha entered no contest pleas in December 2025. However, Pickell withdrew a previously negotiated Cobbs agreement in February after reviewing four victim impact statements. The judge said the statements revealed greater harm than originally understood. McConiha was allowed to withdraw his pleas and it returned the case to the trial docket. Then, the suspect changed attorneys from John Tosto to Ezekiel Zanetta. The allegations surfaced after McConiha sold a drone online containing an SD card with images allegedly captured in the bathroom. The buyer contacted police, and McConiha was subsequently charged, Michigan State Police officials previously said. McConiha no longer works at Crosswinds Aviation. The company previously said it cooperated with the investigation and immediately provided investigators access after learning of the allegations. McConiha's sentencing date has not yet been posted in the court record.",
+      "url": "https://www.mlive.com/news/flint/2026/12/flight-instructor-found-guilty-of-secretly-recording-women-in-flint-bathroom.html",
+      "source": "mlive",
+      "image": "https://www.mlive.com/resizer/v2/ZPYEYRIBENAN3FLFFEIR6G7LIM.jpg?auth=bc61032b9778386cd22e37f199390d650f3fa523a088e0420a12bc3d8362be19&width=1280&smart=true",
+      "publishedAt": "2026-12-09T22:44:00Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 60,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (1 terms)",
+        "restroom context (2 terms)",
         "category terms (1)",
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Caught on a hidden camera in the house she went to clean in Aydın! 1.5 million worth of jewelry missing\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-08T23:04:56.849Z"
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Flight instructor found guilty of secretly recording women in Flint bathroom\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-10T02:22:15.488Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn",
+      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave following an arrest for child pornography possession, which authorities say includes hidden camera footage of students in a bathroom. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Tuesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the northern district said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account to \"send cryptocurrency to a dark web website known to host child pornography.\" A warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to get child pornography, the document said. Clanton told the interviewers there was a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, agents went to Boynton Middle School in Ithaca, where the FBI says Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said it found a folder with 5,000 images and video, most of which showed child porn, including videos depicting sexual activity between adults and children, some of which were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton had been arrested on allegations connected to child sexual abuse materials, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera.",
+      "url": "https://www.localsyr.com/news/local-news/malik-clanton-child-porn-possession-accusations/",
+      "source": "NewsChannel 9",
+      "image": "https://www.localsyr.com/wp-content/uploads/sites/63/2026/10/GettyImages-1056779176-e1792597979890.jpg?strip=1&w=640",
+      "publishedAt": "2026-12-10T01:30:30Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-10T02:22:15.488Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Ithaca middle school band director on leave for alleged child porn possession, recording students in bathroom",
+      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave and is not allowed back following an arrest for child pornography possession, which authorities say included hidden camera footage of students in a bathroom at the building he worked at. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Tuesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the Northern District of New York said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account on the platform to \"send cryptocurrency to a dark web website known to host child pornography.\" A search warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to obtain child pornography, the document said. Clanton told the interviewing agents he had a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, the FBI went to Boynton Middle School in Ithaca, where Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said it found a folder with 5,000 images and video, most of which showed child porn, including videos depicting sexual activity between adults and children, some of which were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton had been arrested on allegations connected to child sexual abuse materials, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera.",
+      "url": "https://www.localsyr.com/news/local-news/ithaca-middle-school-band-director-on-leave-for-alleged-child-porn-possession-recording-students-in-bathroom/",
+      "source": "NewsChannel 9",
+      "image": "https://www.localsyr.com/wp-content/uploads/sites/63/2026/10/GettyImages-1056779176-e1792597979890.jpg?strip=1&w=640",
+      "publishedAt": "2026-12-10T01:30:30Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca middle school band director on leave for alleged child porn possession, recording students in bathroom\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-10T02:22:15.488Z"
     }
   ]
 }
