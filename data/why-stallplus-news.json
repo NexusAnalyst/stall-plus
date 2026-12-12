@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:15:27.859Z",
+  "updatedAt": "2026-12-12T05:04:12.532Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -11,10 +11,10 @@
     "errors": []
   },
   "reviewSummary": {
-    "published": 4,
-    "pending": 3,
+    "published": 3,
+    "pending": 6,
     "rejected": 63,
-    "carriedForward": 4
+    "carriedForward": 3
   },
   "categoryCounts": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "hidden-cameras",
       "label": "Hidden Cameras in Public Spaces",
-      "count": 2
+      "count": 1
     },
     {
       "id": "workplace-privacy",
@@ -117,59 +117,17 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Hidden camera stories raise restroom privacy expectations. \"Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds\" supports additional sightline protection messaging without claiming surveillance detection or guaranteed prevention."
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "Two women settle WVSP hidden camera suits for $1M each",
-      "description": "CHARLESTON - Two women who sued the West Virginia State Police over a hidden camera in the State Police Academy's women's locker room have each settled their lawsuits for $1 million. Attorney John-Mark Atkinson said the women, including longtime State Trooper Talia Divita, reached the settlements in Kanawha Circuit Court in April but waited to announce them until the other lawsuits tied to the camera were resolved. Divita has been a trooper since January 2003. Another woman, whose name was not given, filed suit in February 2024, according to the station. The lawsuits allege that a camera aimed at the academy's showers in Institute recorded women as they changed and showered without their knowledge or consent. Atkinson said the recordings were viewed by at least three male State Police members, and the lawsuit alleges they were stored on a thumb drive. \"The West Virginia State Police showed a blatant disregard for the rights of these women,\" Atkinson said in a news release. \"No woman should have to worry about being recorded in a workplace locker room, especially on state-owned property.\" He said high-ranking State Police leaders knew about the recordings and the destruction of evidence \"and did nothing.\" The camera surfaced in February 2023, when an anonymous letter to then-Gov. Jim Justice described recording devices in the locker room. The letter was later revealed to have come from former State Police Cpl. Joseph Comer. A separate lawsuit alleged that the now-deceased 1st Sgt. Joseph Portaro placed the camera. The lawsuit claims that by 2020 the State Police superintendent knew about the recordings and the destruction of evidence, and that no one who viewed or destroyed them was disciplined. The news release says high-ranking officials later destroyed the thumb drive. The State Police declined to comment on the settlements. The settlements follow the Sept. 16 approval by Kanawha Circuit Judge Kenneth Ballard of a $9.1 million class-action settlement. The class included women who used the academy's locker room or bathroom facilities between Jan. 1, 2015, and March 20, 2023, and were exposed to a hidden camera. The litigation grew to include more than 80 related individual lawsuits and that Ballard also approved settlements of more than 40 individual cases that day. The class settlement also requires nonmonetary steps to improve security at the academy. Comer has a separate lawsuit pending against the State Police, claiming he was retaliated against for reporting the matter to Justice.",
-      "url": "https://www.legalnewsline.com/west-virginia-record/two-women-settle-wvsp-hidden-camera-suits-for-1m-each/article_801d19f6-af08-41c4-a3eb-3d856b6d5088.html",
-      "source": "Legal Newsline",
-      "image": "https://bloximages.chicago2.vip.townnews.com/legalnewsline.com/content/tncms/assets/v3/editorial/7/51/751f3072-199b-44f6-a989-f99075b69c05/68cc417e9def7.image.jpg?crop=999%2C525%2C0%2C37",
-      "publishedAt": "2026-12-04T12:57:00Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 75,
-      "confidenceLabel": "high",
-      "matchReasons": [
-        "restroom context (3 terms)",
-        "category terms (1)",
-        "primary topic in title",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Hidden camera stories raise restroom privacy expectations. \"Two women settle WVSP hidden camera suits for $1M each\" supports additional sightline protection messaging without claiming surveillance detection or guaranteed prevention."
     }
   ],
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Ithaca Teacher Malik Clanton Charged in Child Porn Case",
-      "description": "A band director at Boynton Middle School in Ithaca has been charged with receiving and possessing child pornography and is accused of secretly filming students in a school bathroom. Malik Haquan Clanton, 32, remains in federal custody after agents say an external hard drive at his home contained more than 5,000 images and videos that appeared mostly to be child pornography, along with a hidden folder on his iPhone that appeared to show middle schoolers using a bathroom stall. According to Ithaca Voice, the external hard drive seized from Clanton's home contained more than 5,000 images and videos that appeared mostly to be child pornography. A separate hidden folder on his phone held images that the affidavit said \"appeared to have been captured by a hidden camera\" and showed middle school-age children using the bathroom inside a stall, the outlet reported. The New York Post reports that the stall shown in the images had blue walls and a painted epoxy-type floor with a distinct scratch in the paint, according to the complaint, and that investigators later identified a school bathroom stall matching the one shown in the photos on Clanton's phone. The Post also reports that the FBI searched Boynton Middle School on Dec. 8 but found no hidden recording devices at the school. How the Investigation Began Federal investigators began looking into Clanton in December after receiving a referral from a cryptocurrency exchange, the Ithaca Voice reports. The Post adds that, according to the filing, Clanton used his cryptocurrency exchange account to send digital currency to a website known to host child pornography, and that court documents say he confessed on Dec. 7 to using cryptocurrency to buy child pornography. He also claimed, per the same court documents, to have a significant amount of child pornography on his iPhone and other devices. On Dec. 7, the FBI obtained a search warrant for Clanton's vehicle and his Groton home, per the Ithaca Voice's reporting. That search reportedly turned up the external hard drive, which the Post reports also contained videos of infants and children being sexually abused by adults. Court Appearance and Charges Clanton appeared via video before U.S. Magistrate Judge Miroslav Lovric in federal court and was detained pending further proceedings, according to the Ithaca Voice's reporting. He was arrested on Dec. 7 and charged with receiving and possessing child pornography, with the U.S. Attorney's Office announcing the charges on Dec. 9. The U.S. Attorney's Office for the Northern District of New York confirmed that Clanton appeared in federal court on those charges. First Assistant U.S. Attorney John A. Sarcone III said educators have a duty to maintain a safe school environment and that Clanton allegedly betrayed that trust, according to the Post, adding that Clanton will be prosecuted. FBI Special Agent in Charge Craig L. Tremaroli, who leads the agency's Albany Field Office, said the alleged behavior is especially disturbing given Clanton's trusted role as a middle school teacher and that authorities are using every resource necessary to bring the alleged predator to justice, per the Post's reporting. If convicted, Clanton could face up to 20 years in prison and would be required to register as a sex offender, the Post reports. District Response The Ithaca City School District said it was informed by the FBI on Dec. 7 that a Boynton Middle School teacher had been arrested in connection with allegations involving child sexual abuse materials. In a statement Wednesday, the district said student safety and well-being remain its highest priority and acknowledged that the allegations will distress the school community. The district confirmed that Clanton has been placed on administrative leave and, if released from custody, will not have access to students and will not be permitted on school grounds or at any district-sponsored events. The district also said it is cooperating with federal law enforcement agents to determine if any involvement occurred within the school district.",
-      "url": "https://hoodline.com/2026/12/ithaca-band-teacher-accused-of-hiding-camera-in-middle-school-bathroom/",
-      "source": "Hoodline",
-      "image": "https://img.hoodline.com/2026/12/ithaca-band-teacher-accused-of-hiding-camera-in-middle-school-bathroom.webp",
-      "publishedAt": "2026-12-10T15:47:48Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 50,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca Teacher Malik Clanton Charged in Child Porn Case\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-11T05:15:27.859Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
       "title": "Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn",
-      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave following an arrest for child pornography possession, which authorities say includes hidden camera footage of students in a bathroom. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Wednesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the northern district said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account to \"send cryptocurrency to a dark web website known to host child pornography.\" A warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to get child pornography, the document said. Clanton told the interviewers there was a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, agents went to Boynton Middle School in Ithaca, where the FBI said Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said a hard drive from Clanton's home had thousands of child porn videos and images, including videos depicting sexual activity between adults and children, some of whom were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton was arrested on allegations connected to child sexual abuse materials, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera.",
-      "url": "https://www.informnny.com/news/local-news/ithaca-middle-school-band-teacher-on-leave-for-allegedly-having-footage-of-students-in-bathroom-other-child-porn/",
-      "source": "WWTI - InformNNY.com",
-      "image": "https://www.informnny.com/wp-content/uploads/sites/58/2026/12/handcuffs-1-e1749942028740.jpg?strip=1&w=640",
-      "publishedAt": "2026-12-10T14:40:32Z",
+      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave following an arrest for child pornography possession, which authorities say includes hidden camera footage of students in a bathroom. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Wednesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the northern district said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account to \"send cryptocurrency to a dark web website known to host child pornography.\" A warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to get child pornography, the document said. Clanton told the interviewers there was a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, agents went to Boynton Middle School in Ithaca, where the FBI said Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said a hard drive from Clanton's home had thousands of child porn videos and images, including videos depicting sexual activity between adults and children, some of whom were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton was arrested on allegations connected to child sexual abuse material, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera. On Thursday, Dec. 10, Tompkins County District Attorney Matthew Van Houten also responded to the case in a statement. \"I am grateful for the fast and decisive action taken by the federal authorities in their investigation and detention of Malik Clanton,\" Van Houten said. \"We cannot allow the children in our community to be exposed to individuals who endanger their physical and emotional safety.\" Van Houten added that the District Attorney's Office is working closely with federal prosecutors as the case progresses.",
+      "url": "https://www.mytwintiers.com/crime/ithaca-middle-school-band-teacher-on-leave-for-allegedly-having-footage-of-students-in-bathroom-other-child-porn/",
+      "source": "WETM 18 News",
+      "image": "https://www.mytwintiers.com/wp-content/uploads/sites/89/2026/12/handcuffs-1-e1749942028740.jpg?strip=1&w=640",
+      "publishedAt": "2026-12-11T19:45:28Z",
       "category": "Hidden Cameras in Public Spaces",
       "categoryId": "hidden-cameras",
       "priority": 3,
@@ -181,16 +139,79 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-11T05:15:27.859Z"
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
     },
     {
       "provider": "NewsAPI.ai",
-      "title": "Male violin teacher charged with voyeurism over alleged filming of 5 men in Victoria Park Swimming Pool changing room",
-      "description": "10th December 2026 - (Hong Kong) A male violin teacher charged with voyeurism over alleged filming of five men in Victoria Park Swimming Pool changing room, bail granted until 5th February. A 27-year-old private violin teacher has been charged with one count of voyeurism over allegations that he secretly filmed five men inside the men's changing room at Victoria Park Swimming Pool. The case had its first hearing at Eastern Magistrates' Courts on 10th December 2026. He was not required to enter a plea, and the hearing was adjourned until 5th February 2027 to allow the defence to obtain prosecution papers and provide legal advice. The defendant was granted bail of HK$3,000. The defendant, Yu Lok-kwan, aged 27 and reported as a private violin teacher, is charged with covertly filming five unidentified men on 4th July 2026 inside the men's changing room on the Upper Ground (UG) floor of Victoria Park Swimming Pool at 1 Hing Fat Street, Causeway Bay. The charge alleges that the men were in a place where a person could reasonably be expected to be nude, expose intimate body parts, or engage in an intimate act, and in circumstances giving rise to a reasonable expectation of privacy, while the defendant acted regardless of whether they consented to being filmed.",
-      "url": "https://www.dimsumdaily.hk/male-violin-teacher-charged-with-voyeurism-over-alleged-filming-of-5-men-in-victoria-park-swimming-pool-changing-room/",
-      "source": "Dimsum Daily",
-      "image": "https://cdn.dimsumdaily.hk/wp-content/uploads/2026/12/10225843/Victoria-Park-Swimming-Pool-33.webp",
-      "publishedAt": "2026-12-10T15:00:07Z",
+      "title": "Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn",
+      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave following an arrest for child pornography possession, which authorities say includes hidden camera footage of students in a bathroom. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Wednesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the northern district said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account to \"send cryptocurrency to a dark web website known to host child pornography.\" A warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to get child pornography, the document said. Clanton told the interviewers there was a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, agents went to Boynton Middle School in Ithaca, where the FBI said Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said a hard drive from Clanton's home had thousands of child porn videos and images, including videos depicting sexual activity between adults and children, some of whom were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton was arrested on allegations connected to child sexual abuse material, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera. On Thursday, Dec. 10, Tompkins County District Attorney Matthew Van Houten also responded to the case in a statement. \"I am grateful for the fast and decisive action taken by the federal authorities in their investigation and detention of Malik Clanton,\" Van Houten said. \"We cannot allow the children in our community to be exposed to individuals who endanger their physical and emotional safety.\" Van Houten added that the District Attorney's Office is working closely with federal prosecutors as the case progresses.",
+      "url": "https://www.rochesterfirst.com/new-york-state/ithaca-middle-school-band-teacher-on-leave-for-allegedly-having-footage-of-students-in-bathroom-other-child-porn/",
+      "source": "RochesterFirst",
+      "image": "https://www.rochesterfirst.com/wp-content/uploads/sites/66/2026/12/handcuffs-1-e1749942028740.jpg?strip=1&w=640",
+      "publishedAt": "2026-12-11T19:36:52Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Shelly Palmer: Are we recording this?",
+      "description": "Think About This: A couple of billion people recording billions of conversations and ingesting them into personal knowledge bases. What could possibly go wrong? Your AI assistant needs your data... as much of it as possible. To serve you well, part of what it needs is good transcriptions of your conversations. You can already use any number of stealthy tools to record your online meetings, and secretly recording in-person meetings in conference rooms has been child's play for decades. But what about the rest of your interactions: hallway conversations, chance meetings, serendipitous moments? I got my Muse Charm yesterday (which is capable of listening and recording), and I just learned about Nothing's Ear Note: a pair of earbuds with a case that doubles as a recorder alongside a companion app that helps you organize your meetings. A button on the case with a red record dot starts recording and doesn't stop until you press it again. Without the headphones in, the case records in-person meetings with its built-in mics. With the buds in for a call or Zoom, it captures your voice and whatever is flowing through your headphones. Most online meetings already begin with someone asking, \"Is this meeting being recorded?\" In practice, meeting hosts who don't want meetings recorded usually make that a condition of attendance. This tech is going to put a bit of pressure on all of that. We're about to go through the cellphone camera phase of our AI transition. If you remember when cellphones with cameras were introduced, people were concerned that they would be used to take pictures in public restrooms. Over time, that fear was not only realized but exceeded: taking selfies in front of a public restroom mirror is now so accepted, it's practically a \"proof of life\" requirement. For the next few years, if people see you are wearing earbuds or smart glasses or have a Muse Charm or Apple Watch, they are going to start asking if you are recording the conversation. At some point, we will learn to accept the fact that we are not only being surveilled by the data-elite, but by everyone (both friend and foe). I'm trying to work out how I feel about being ingested into the permanent knowledge base of everyone I interact with, where every word can be scrutinized and every action analyzed. There are benefits to having that kind of knowledge base, but we already know what the downside looks like: the \"got ya\" moments captured on video every day, from security cameras to just stuff that happens while people are randomly recording. Now, multiply that by one or two orders of magnitude. A couple of billion people recording billions of conversations and ingesting them into personal knowledge bases. What could possibly go wrong? As always, your thoughts and comments are both welcome and encouraged. -s About Shelly Palmer Shelly Palmer is the Professor of Advanced Media in Residence at Syracuse University's S.I. Newhouse School of Public Communications and CEO of The Palmer Group, a consulting practice that helps Fortune 500 companies with technology, media and marketing. Named LinkedIn's \"Top Voice in Technology,\" he covers tech and business for Good Day New York, is a regular commentator on CNN and writes a popular daily business blog. He's a bestselling author, and the creator of the popular, free online course, Generative AI for Execs. Follow @shellypalmer or visit shellypalmer.com.",
+      "url": "https://www.moosejawtoday.com/opinion/shelly-palmer-are-we-recording-this-13120902",
+      "source": "MooseJawToday.com",
+      "image": "https://www.vmcdn.ca/f/files/sasktoday/images/misc/a-shelly-palmer-2024/shotgun-mics-2048x1152.jpg;w=960;h=624;mode=crop",
+      "publishedAt": "2026-12-11T15:39:04Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Shelly Palmer: Are we recording this\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Shelly Palmer: Are we recording this?",
+      "description": "Think About This: A couple of billion people recording billions of conversations and ingesting them into personal knowledge bases. What could possibly go wrong? Your AI assistant needs your data... as much of it as possible. To serve you well, part of what it needs is good transcriptions of your conversations. You can already use any number of stealthy tools to record your online meetings, and secretly recording in-person meetings in conference rooms has been child's play for decades. But what about the rest of your interactions: hallway conversations, chance meetings, serendipitous moments? I got my Muse Charm yesterday (which is capable of listening and recording), and I just learned about Nothing's Ear Note: a pair of earbuds with a case that doubles as a recorder alongside a companion app that helps you organize your meetings. A button on the case with a red record dot starts recording and doesn't stop until you press it again. Without the headphones in, the case records in-person meetings with its built-in mics. With the buds in for a call or Zoom, it captures your voice and whatever is flowing through your headphones. Most online meetings already begin with someone asking, \"Is this meeting being recorded?\" In practice, meeting hosts who don't want meetings recorded usually make that a condition of attendance. This tech is going to put a bit of pressure on all of that. We're about to go through the cellphone camera phase of our AI transition. If you remember when cellphones with cameras were introduced, people were concerned that they would be used to take pictures in public restrooms. Over time, that fear was not only realized but exceeded: taking selfies in front of a public restroom mirror is now so accepted, it's practically a \"proof of life\" requirement. For the next few years, if people see you are wearing earbuds or smart glasses or have a Muse Charm or Apple Watch, they are going to start asking if you are recording the conversation. At some point, we will learn to accept the fact that we are not only being surveilled by the data-elite, but by everyone (both friend and foe). I'm trying to work out how I feel about being ingested into the permanent knowledge base of everyone I interact with, where every word can be scrutinized and every action analyzed. There are benefits to having that kind of knowledge base, but we already know what the downside looks like: the \"got ya\" moments captured on video every day, from security cameras to just stuff that happens while people are randomly recording. Now, multiply that by one or two orders of magnitude. A couple of billion people recording billions of conversations and ingesting them into personal knowledge bases. What could possibly go wrong? As always, your thoughts and comments are both welcome and encouraged. -s About Shelly Palmer Shelly Palmer is the Professor of Advanced Media in Residence at Syracuse University's S.I. Newhouse School of Public Communications and CEO of The Palmer Group, a consulting practice that helps Fortune 500 companies with technology, media and marketing. Named LinkedIn's \"Top Voice in Technology,\" he covers tech and business for Good Day New York, is a regular commentator on CNN and writes a popular daily business blog. He's a bestselling author, and the creator of the popular, free online course, Generative AI for Execs. Follow @shellypalmer or visit shellypalmer.com.",
+      "url": "https://www.sasktoday.ca/opinion/shelly-palmer-are-we-recording-this-13120902",
+      "source": "SaskToday.ca",
+      "image": "https://www.vmcdn.ca/f/files/sasktoday/images/misc/a-shelly-palmer-2024/shotgun-mics-2048x1152.jpg;w=960;h=624;mode=crop",
+      "publishedAt": "2026-12-11T15:39:04Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 50,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Shelly Palmer: Are we recording this\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Jeffersonville man pleads guilty to voyeurism in Wilmington College case",
+      "description": "WILMINGTON, Ohio -- A Jeffersonville man accused of hiding in the ceiling area of a women's locker room at Wilmington College pleaded guilty to voyeurism Tuesday in Clinton County Municipal Court. Jayson Barker, 23, was remanded to jail without bond following his final pretrial hearing, according to court documents. He had been released from Clinton County Jail on Sept. 24 after posting a $22,000 bond. Barker was originally charged with 11 counts of voyeurism following a Sept. 22 incident at the college's Scheve Athletic Center. Wilmington Police responded to the college at 9:40 p.m. Sept. 22 after receiving a report that an individual was taking photos of members of the women's soccer team while they were changing in the locker room. According to a probable cause affidavit, a Wilmington College campus safety officer told police that Barker was above the drop ceiling in the women's locker room while 11 women were changing clothes. The women reportedly saw a hand holding a phone emerge from the ceiling, followed by a flash as if a photograph or video was being taken. Barker told police he had been above the drop ceiling reading the Bible on his phone and denied taking any photographs. He said he sometimes went above the ceiling to read on his phone and would turn the phone off before returning to work. The phone had been turned off at some point before police arrived, according to the affidavit. Barker was working at Wilmington College as a contracted custodial employee with Scioto Services at the time of his arrest. The college terminated its contract with the company following the incident. Sentencing is set for Jan. 5, 2027, at 2 p.m.",
+      "url": "https://www.recordherald.com/2026/12/11/jeffersonville-man-pleads-guilty-to-voyeurism-in-wilmington-college-case/",
+      "source": "The Record Herald",
+      "image": "https://www.recordherald.com/wp-content/uploads/2026/12/137384644_web1_jayson-barker-mugshot.jpg",
+      "publishedAt": "2026-12-11T13:00:00Z",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
@@ -202,8 +223,30 @@
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Male violin teacher charged with voyeurism over alleged filming of 5 men in Victoria Park Swimming Pool changing room\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-11T05:15:27.859Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Jeffersonville man pleads guilty to voyeurism in Wilmington College case\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Jeffersonville man pleads guilty to voyeurism in Wilmington College case",
+      "description": "WILMINGTON, Ohio -- A Jeffersonville man accused of hiding in the ceiling area of a women's locker room at Wilmington College pleaded guilty to voyeurism Tuesday in Clinton County Municipal Court. Jayson Barker, 23, was remanded to jail without bond following his final pretrial hearing, according to court documents. He had been released from Clinton County Jail on Sept. 24 after posting a $22,000 bond. Barker was originally charged with 11 counts of voyeurism following a Sept. 22 incident at the college's Scheve Athletic Center. Wilmington Police responded to the college at 9:40 p.m. Sept. 22 after receiving a report that an individual was taking photos of members of the women's soccer team while they were changing in the locker room. According to a probable cause affidavit, a Wilmington College campus safety officer told police that Barker was above the drop ceiling in the women's locker room while 11 women were changing clothes. The women reportedly saw a hand holding a phone emerge from the ceiling, followed by a flash as if a photograph or video was being taken. Barker told police he had been above the drop ceiling reading the Bible on his phone and denied taking any photographs. He said he sometimes went above the ceiling to read on his phone and would turn the phone off before returning to work. The phone had been turned off at some point before police arrived, according to the affidavit. Barker was working at Wilmington College as a contracted custodial employee with Scioto Services at the time of his arrest. The college terminated its contract with the company following the incident. Sentencing is set for Jan. 5, 2027, at 2 p.m.",
+      "url": "https://www.wnewsj.com/2026/12/11/jeffersonville-man-pleads-guilty-to-voyeurism-in-wilmington-college-case/",
+      "source": "Wilmington News Journal",
+      "image": "https://www.wnewsj.com/wp-content/uploads/2026/12/137384644_web1_jayson-barker-mugshot.jpg",
+      "publishedAt": "2026-12-11T13:51:54Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Jeffersonville man pleads guilty to voyeurism in Wilmington College case\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-12T05:04:12.532Z"
     }
   ]
 }
