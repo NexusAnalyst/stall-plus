@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:54:35.020Z",
+  "updatedAt": "2026-12-14T03:13:00.379Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,7 +13,7 @@
   "reviewSummary": {
     "published": 2,
     "pending": 1,
-    "rejected": 64,
+    "rejected": 60,
     "carriedForward": 2
   },
   "categoryCounts": [
@@ -100,24 +100,26 @@
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn",
-      "description": "ITHACA, N.Y. (WSYR-TV) -- A band teacher at an Ithaca middle school is on leave following an arrest for child pornography possession, which authorities say includes hidden camera footage of students in a bathroom. The U.S. Attorney's Office for the Northern District of New York said in a statement that 32-year-old Malik Clanton, of Groton, was in federal court on Wednesday, Dec. 9 on charges of receiving and possessing child pornography. A court document filed with the United States District Court for the northern district said that earlier this month, the FBI got a referral from a \"major U.S.-based cryptocurrency exchange and financial platform\" on Clanton allegedly using his cryptocurrency account to \"send cryptocurrency to a dark web website known to host child pornography.\" A warrant was obtained to search Clanton, his home and his car, according to the document, which was written by an FBI special agent. In an interview with a bureau task force officer and a New York State Police investigator outside his home on Dec. 7, Clanton admitted to using cryptocurrency to buy access to a web site to get child pornography, the document said. Clanton told the interviewers there was a \"substantial amount\" of child porn on the Apple iPhone he had on him, along with other devices in his residence. He also gave authorities the iPhone's PIN. The suspect was then taken to a state police station in the village of Homer, where the interviewing agents and other search team members reviewed the iPhone. A hidden folder was found on the device with videos and images that appeared to be from a hidden camera. \"In particular, there were a series of hidden camera images and videos that depicted middle school-aged children using the bathroom in a bathroom stall,\" the document said. On Dec. 8, agents went to Boynton Middle School in Ithaca, where the FBI said Clanton works as a band director. The document added that bureau agents and an Ithaca City School District employee swept the building for electronic recording devices and found a bathroom at the school that matched the one in the pictures and videos from Clanton's iPhone. The FBI also said a hard drive from Clanton's home had thousands of child porn videos and images, including videos depicting sexual activity between adults and children, some of whom were infants. A statement on the Ithaca school district's website confirmed a teacher at Boynton was arrested on allegations connected to child sexual abuse material, but did not name Clanton. The employee has been placed on administrative leave and won't be allowed on school grounds, to attend district-sponsored events or have access to students if they get out of custody, the district said. The statement also noted that counselors, social workers and other support professionals are available to help students and staff. \"The safety and well-being of our students remain our highest priority. We recognize the deeply troubling nature of these allegations and share the concern, hurt, and distress that this news will cause for our students, families, staff, and our broader community,\" the district said. The statement added that the district is also cooperating with authorities to determine \"if any involvement occurred within the school district,\" but did not mention the hidden camera. On Thursday, Dec. 10, Tompkins County District Attorney Matthew Van Houten also responded to the case in a statement. \"I am grateful for the fast and decisive action taken by the federal authorities in their investigation and detention of Malik Clanton,\" Van Houten said. \"We cannot allow the children in our community to be exposed to individuals who endanger their physical and emotional safety.\" Van Houten added that the District Attorney's Office is working closely with federal prosecutors as the case progresses.",
-      "url": "https://www.mytwintiers.com/crime/ithaca-middle-school-band-teacher-on-leave-for-allegedly-having-footage-of-students-in-bathroom-other-child-porn/",
-      "source": "WETM 18 News",
-      "image": "https://www.mytwintiers.com/wp-content/uploads/sites/89/2026/12/handcuffs-1-e1749942028740.jpg?strip=1&w=640",
-      "publishedAt": "2026-12-11T19:45:28Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 50,
+      "title": "Swindon man accused of stalking and secretly recording woman",
+      "description": "A man has been accused of stalking and secretly recording a woman using hidden cameras. Mark Mortimer, 45, of Helmsdale, Haydon wick in Swindon, is facing six counts of voyeurism and one count of stalking after allegedly installing hidden cameras to record a woman without her consent. He is due to appear at Swindon Magistrates' Court on Monday, December 14. Three of the voyeurism charges allege that Mortimer recorded a person performing a private act for sexual gratification without their knowledge or consent. These alleged offences are said to have taken place between November 1 and December 31, 2023, July 1 and July 31, 2024, and July 1 and September 2, 2025. Three additional charges allege that he installed recording equipment or altered a structure to observe someone in private for the same purpose. The dates listed in the charges cover three separate periods: January 1 to December 31, 2023, January 1 to December 31, 2024, and January 1 to September 2, 2025. The stalking charge relates to claims that Mortimer caused serious alarm or distress through the alleged use of hidden recording devices from January 1, 2023 to September 3, 2025. It is alleged that he installed a Ring doorbell camera inside a closet in 2023 to record the woman, placed another camera on top of a bedroom cupboard in July 2024, and hid a camera inside a bush radio in August 2025. The charge states that he knew, or ought to have known, his actions would cause alarm or distress.",
+      "url": "https://www.swindonadvertiser.co.uk/news/26814022.swindon-man-accused-stalking-woman-hidden-cameras/",
+      "source": "Adver Sport Desk",
+      "image": "https://www.swindonadvertiser.co.uk/resources/images/21838024.jpg?type=og-image&xType=0&yType=380",
+      "publishedAt": "2026-12-13T14:39:00Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "published within 7 days"
+        "restroom context (1 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca middle school band teacher on leave for allegedly having footage of students in bathroom, other child porn\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-13T03:54:35.020Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Swindon man accused of stalking and secretly recording woman\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-14T03:13:00.379Z"
     }
   ]
 }
