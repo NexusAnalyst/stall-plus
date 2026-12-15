@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:13:00.379Z",
+  "updatedAt": "2026-12-15T09:27:16.850Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -11,10 +11,10 @@
     "errors": []
   },
   "reviewSummary": {
-    "published": 2,
+    "published": 1,
     "pending": 1,
-    "rejected": 60,
-    "carriedForward": 2
+    "rejected": 69,
+    "carriedForward": 1
   },
   "categoryCounts": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "hidden-cameras",
       "label": "Hidden Cameras in Public Spaces",
-      "count": 1
+      "count": 0
     },
     {
       "id": "workplace-privacy",
@@ -74,52 +74,29 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Visible stall gaps turn routine restroom use into a privacy risk. \"Prairie Grove man pleads guilty to video voyeurism related to hiding in Walmart women's restroom stall | Arkansas Democrat Gazette\" supports messaging around dignity, sightline coverage, and practical restroom upgrades without renovation work."
-    },
-    {
-      "provider": "NewsData.io",
-      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
-      "description": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that, with a few exceptions, the apps did not detect the two hidden cameras installed for the test. For the report, EFF purchased apps on Amazon with the highest number of downloads or positive reviews, indicating that they were likely the most widely used apps at the time of the research. The apps were tested at EFF offices, where two cameras - one hidden in a bulky power strip and the other hidden in an alarm clock - were installed. The iOS apps were retested at a home to determine whether the results changed in an environment with fewer connected devices. Almost all of the apps looked for devices connected to Wi-Fi or Bluetooth, while others offered either infrared or lens detection. Several also utilized the phone’s magnetometer to try to sense a nearby camera’s electronics–which didn’t work. Regardless of the means used, few of the apps were able to locate both of the hidden cameras in EFF’s test. “Camera detector apps should work as promised so people who buy them can find and remove hidden cameras to guard their privacy and safety,” Galperin said. There is a scourge of hidden cameras turning up in hotels, restrooms, changing areas, and under desks. Everyone should be able to sleep, try on clothes, go to the bathroom, or stay at a hotel or Airbnb without having to worry they are being watched. As it stands, some companies that make camera detector apps may be promoting a false sense of security, while profiting from people’s very real fear of being recorded by a hidden camera. EFF's mission is to ensure that technology supports freedom, justice, and innovation for all people of the world. We work across strategy – litigating, lobbying lawmakers, pressuring companies, building and analyzing tech products, and educating and mobilizing the public – to create policies, laws, and tools that protect every aspect of your life. For the full report: https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable Contact: Eva Galperin Director of Cybersecurity eva@eff.org",
-      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
-      "source": "Electronic Frontier Foundation",
-      "image": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-      "publishedAt": "2026-12-07 20:00:33",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 75,
-      "confidenceLabel": "high",
-      "matchReasons": [
-        "restroom context (3 terms)",
-        "category terms (1)",
-        "primary topic in title",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Hidden camera stories raise restroom privacy expectations. \"Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds\" supports additional sightline protection messaging without claiming surveillance detection or guaranteed prevention."
     }
   ],
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Swindon man accused of stalking and secretly recording woman",
-      "description": "A man has been accused of stalking and secretly recording a woman using hidden cameras. Mark Mortimer, 45, of Helmsdale, Haydon wick in Swindon, is facing six counts of voyeurism and one count of stalking after allegedly installing hidden cameras to record a woman without her consent. He is due to appear at Swindon Magistrates' Court on Monday, December 14. Three of the voyeurism charges allege that Mortimer recorded a person performing a private act for sexual gratification without their knowledge or consent. These alleged offences are said to have taken place between November 1 and December 31, 2023, July 1 and July 31, 2024, and July 1 and September 2, 2025. Three additional charges allege that he installed recording equipment or altered a structure to observe someone in private for the same purpose. The dates listed in the charges cover three separate periods: January 1 to December 31, 2023, January 1 to December 31, 2024, and January 1 to September 2, 2025. The stalking charge relates to claims that Mortimer caused serious alarm or distress through the alleged use of hidden recording devices from January 1, 2023 to September 3, 2025. It is alleged that he installed a Ring doorbell camera inside a closet in 2023 to record the woman, placed another camera on top of a bedroom cupboard in July 2024, and hid a camera inside a bush radio in August 2025. The charge states that he knew, or ought to have known, his actions would cause alarm or distress.",
-      "url": "https://www.swindonadvertiser.co.uk/news/26814022.swindon-man-accused-stalking-woman-hidden-cameras/",
-      "source": "Adver Sport Desk",
-      "image": "https://www.swindonadvertiser.co.uk/resources/images/21838024.jpg?type=og-image&xType=0&yType=380",
-      "publishedAt": "2026-12-13T14:39:00Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
+      "title": "Ithaca band teacher facing child porn charges found dead in Broome County Jail",
+      "description": "TOWN OF DICKINSON, N.Y. (WROC) -- A 32-year-old Ithaca middle school band director accused of possessing thousands of images and videos of child sexual abuse material, including hidden-camera footage of students in a school bathroom, was found dead in his Broome County Jail cell Sunday morning. The Groton man, Malik Clanton, had appeared in federal court days earlier on charges of receiving and possessing child pornography. The Broome County Sheriff's Office is investigating his death as an apparent suicide. Clanton was found unresponsive in his cell around 8:34 a.m. Dec. 13. Deputies and emergency personnel attempted life-saving measures, including CPR and the use of a defibrillator, but were unsuccessful. Clanton was pronounced dead at 8:49 a.m. The Broome County Medical Examiner's Office will perform an autopsy. The investigation remains ongoing. According to court documents, the investigation began after the FBI received a referral from a cryptocurrency exchange and financial platform regarding alleged transactions involving a website known to host child sexual abuse material. During an interview with federal agents and a New York State Police investigator on Dec. 7, Clanton allegedly admitted to using cryptocurrency to purchase access to the website. Court documents state that he also told investigators there was a substantial amount of child sexual abuse material on his cellphone and other devices at his residence. Investigators found a hidden folder on Clanton's cellphone containing images and videos that appeared to have been recorded using a hidden camera. According to court documents, some of the footage depicted middle school-aged children using a bathroom stall. On Dec. 8, FBI agents went to Boynton Middle School in Ithaca, where Clanton worked as a band director. Investigators identified a bathroom inside the school that matched the one shown in the images and videos recovered from his phone. The FBI also reported finding thousands of images and videos depicting child sexual abuse material on a hard drive at Clanton's residence, including material depicting sexual activity between adults and children. The Ithaca City School District confirmed that an employee at Boynton Middle School had been arrested in connection with allegations involving child sexual abuse material. The district said the employee was placed on administrative leave and would be prohibited from school grounds, district-sponsored events and contact with students if released from custody. The district also said counselors, social workers and other support professionals were available to students and staff. It added that it was cooperating with authorities to determine whether any involvement occurred within the school district. Tompkins County District Attorney Matthew Van Houten said his office was working with federal prosecutors as the case progressed. Clanton was facing between 25 and 40 years in prison and fines of up to $500,000 if convicted, according to the information provided by authorities. He also would have been required to register as a sex offender. The federal charges were pending at the time of his death.",
+      "url": "https://www.rochesterfirst.com/new-york-state/ithaca-band-teacher-facing-child-porn-charges-found-dead-in-broome-county-jail/",
+      "source": "RochesterFirst",
+      "image": "https://www.rochesterfirst.com/wp-content/uploads/sites/66/2026/12/177e6a914267daa053a986afebe618c6.png_up.webp?strip=1&w=640",
+      "publishedAt": "2026-12-14T21:42:52Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 50,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (2)",
-        "primary topic in title",
-        "published within 7 days",
-        "multiple category terms"
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Swindon man accused of stalking and secretly recording woman\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-14T03:13:00.379Z"
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca band teacher facing child porn charges found dead in Broome County Jail\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-15T09:27:16.850Z"
     }
   ]
 }
