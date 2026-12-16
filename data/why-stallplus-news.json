@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:33:18.178Z",
+  "updatedAt": "2026-12-16T20:45:56.660Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,8 +12,8 @@
   },
   "reviewSummary": {
     "published": 0,
-    "pending": 7,
-    "rejected": 62,
+    "pending": 4,
+    "rejected": 66,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -57,12 +57,12 @@
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Ottawa man facing charges after investigation into voyeurism allegations",
-      "description": "Charges laid after search of residence on Ridgevalley Drive, police say An Ottawa man is facing charges following an investigation into allegations of voyeurism at a home in the city's west end. Mark Lacroix, 59, has been charged with mischief and secretly recording a person expecting privacy, the Ottawa Police Service said in a news release Tuesday. Police said officers carried out a search warrant at a residence on Ridgevalley Drive on Dec. 15, after allegations that someone had secretly recorded people in a bathroom without their knowledge or consent. Investigators believe there may be other victims. Police are asking anyone who has either lived at or visited the residence, and who believes they may have been recorded, to contact investigators.",
-      "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-man-facing-charges-after-investigation-into-voyeurism-allegations-9.7463415",
-      "source": "CBC News",
-      "image": "https://i.cbc.ca/ais/1.5998050,1786139370908/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C867%2C487%29%3BResize%3D620",
-      "publishedAt": "2026-12-16T03:21:09Z",
+      "title": "Police believe more victims possible in west end voyeurism investigation",
+      "description": "A 59-year-old man is facing a pair of charges after Ottawa police investigated a voyeurism incident at a home in the west end. Officials said that they received a report that a person was secretly recording others in a bathroom at a house without their knowledge or consent. Following the allegation, police gathered enough evidence to obtain a search warrant at a home on Ridgevalley Drive in the Bayshore community. As a result, Mark Lacroix was charged with secretly record person expecting privacy and mischief. He appeared in court on Dec. 15. Police believe there are more victims who have not come forward. They are asking anyone who has lived or visited a house on Ridgevalley Drive to contact officers.",
+      "url": "https://ottawa.citynews.ca/2026/12/16/police-believe-more-victims-possible-in-west-end-voyeurism-investigation/",
+      "source": "CityNews Ottawa",
+      "image": "https://ottawa.citynews.ca/wp-content/blogs.dir/sites/4/2024/03/25/TitleCard_Cities_Ottawa_1920x1080.jpg",
+      "publishedAt": "2026-12-16T15:15:34Z",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
@@ -75,84 +75,17 @@
         "published within 7 days",
         "multiple category terms"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Ottawa man facing charges after investigation into voyeurism allegations\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Police believe more victims possible in west end voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T20:45:56.660Z"
     },
     {
-      "provider": "NewsAPI.ai",
-      "title": "Ottawa man facing charges after investigation into voyeurism allegations",
-      "description": "An Ottawa man is facing charges following an investigation into allegations of voyeurism at a home in the city's west end. Mark Lacroix, 59, has been charged with mischief and secretly recording a person expecting privacy, the Ottawa Police Service said in a news release Tuesday. Police said officers carried out a search warrant at a residence on Ridgevalley Drive on Dec. 15, after allegations that someone had secretly recorded people in a bathroom without their knowledge or consent. Investigators believe there may be other victims. Police are asking anyone who has either lived at or visited the residence, and who believes they may have been recorded, to contact investigators.",
-      "url": "https://ca.news.yahoo.com/ottawa-man-facing-charges-investigation-031417894.html",
-      "source": "Yahoo",
-      "image": "https://s.yimg.com/lo/mysterio/api/73b4907ef3e2d0a151705f1b0bc83a233f8529059ca2739708074734a49c2bdd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbc.ca%2F6f6b14759052b916e14a032971e64271.jpg_up.jpg",
-      "publishedAt": "2026-12-16T03:14:17Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (2)",
-        "primary topic in title",
-        "published within 7 days",
-        "multiple category terms"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Ottawa man facing charges after investigation into voyeurism allegations\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "West-end Ottawa resident facing charges after voyeurism investigation",
-      "description": "An Ottawa man is facing charges after what the Ottawa Police Service described as an investigation into allegations of voyeurism at a residence in the city's west end. Mark Lacroix, 59, of Ottawa, was to appear in court on Tuesday on charges of secretly recording a person expecting privacy and mischief. In a release, police said the charges were laid following a search of a residence on Ridgevalley Drive earlier on Dec. 15. Recommended The investigation began following allegations that an individual had secretly recorded people in a bathroom at the residence without their knowledge or consent, the release said, adding that investigators believed there may be additional victims who had not yet been identified. Police asking anyone who had lived at or visited the residence on Ridgevalley Drive and who believed they may have been recorded without their knowledge or consent to contact the Ottawa Police Service West Criminal Investigations Section by telephone at 613-236-1222, ext. 2666, or by email at westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, ext. 3000.",
-      "url": "https://ca.news.yahoo.com/west-end-ottawa-resident-facing-004621161.html",
-      "source": "Yahoo",
-      "image": "https://s.yimg.com/lo/mysterio/api/504b5967a43e520d746af9d0e3ac663a4724fbf078bc44c8a61467f808f9fb26/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fottawa_citizen_articles_747%2F9a035e582d949ffb68267482322503b5.jpg_up.jpg",
-      "publishedAt": "2026-12-16T00:46:21Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (2)",
-        "primary topic in title",
-        "published within 7 days",
-        "multiple category terms"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"West-end Ottawa resident facing charges after voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill",
-      "description": "A Montana judge struck down the state's Republican-backed law restricting transgender and intersex people's bathroom access, finding it unconstitutional, court records show. District Judge Leslie Halligan on Monday permanently blocked House Bill 121, which required public buildings, schools, prisons, and domestic violence shelters to designate restrooms, changing rooms, and sleeping quarters by sex, defined by biological markers present at birth. Halligan ruled the law violates the Montana Constitution's guarantees of equal protection, privacy, and due process. Gov. Greg Gianforte signed the law in March 2025, and the ACLU of Montana sued the same day on behalf of five transgender and intersex residents, the Daily Montanan reported. Missoula County later joined the case. Halligan had already blocked the law while the case proceeded. The state argued the law protects women and girls in intimate spaces. Halligan agreed those interests are important but said the state never proved transgender people threaten them. \"Defendants identify no evidence that transgender women, as a class, pose a heightened risk of abuse, harassment, sexual assault, or violence in women's facilities,\" she wrote. At oral argument, she noted, the state pointed to athletic data and to abuses by \"cis men\" when pressed for evidence of harm. She added that Montana already criminalizes sexual assault, indecent exposure, and voyeurism. Halligan also found the law unconstitutionally vague for intersex people and the facilities forced to enforce it. \"At a minimum, the Act does not supply an administrable standard by which all intersex persons may determine their classification,\" she wrote. The ruling relied on a 2026 Montana Supreme Court decision holding that discrimination against transgender people is sex discrimination under the state constitution. Halligan's order doesn't bar the state from enforcing \"otherwise valid and properly tailored laws\" aimed at the same safety concerns. The law's sponsor, Rep. Kerri Seekins-Crowe (R-Billings), joined the case to defend it. After the earlier block, she said she was thankful for a team \"devoted to protecting women's spaces from men who desire to invade them,\" the AP reported. The post GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill appeared first on Raw Story.",
-      "url": "https://dnyuz.com/2026/12/15/gops-bathroom-gimmick-dealt-a-crushing-blow-after-judge-incinerates-red-state-bill/",
-      "source": "DNyuz",
-      "image": "https://dnyuz.com/wp-content/uploads/2026/12/1797366486_republican-party-photo-credit-danielfela-shutterstock-1024x512.jpg",
-      "publishedAt": "2026-12-15T20:28:43Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (3 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (3 terms), category terms (1), published within 7 days). \"GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
+      "provider": "NewsData.io",
       "title": "GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill",
       "description": "A Montana judge struck down the state's Republican-backed law restricting transgender and intersex people's bathroom access, finding it unconstitutional, court records show. District Judge Leslie Halligan on Monday permanently blocked House Bill 121, which required public buildings, schools, prisons, and domestic violence shelters to designate restrooms, changing rooms, and sleeping quarters by sex, defined by biological markers present at birth. Halligan ruled the law violates the Montana Constitution's guarantees of equal protection, privacy, and due process. Gov. Greg Gianforte signed the law in March 2025, and the ACLU of Montana sued the same day on behalf of five transgender and intersex residents, the Daily Montanan reported. Missoula County later joined the case. Halligan had already blocked the law while the case proceeded. The state argued the law protects women and girls in intimate spaces. Halligan agreed those interests are important but said the state never proved transgender people threaten them. \"Defendants identify no evidence that transgender women, as a class, pose a heightened risk of abuse, harassment, sexual assault, or violence in women's facilities,\" she wrote. At oral argument, she noted, the state pointed to athletic data and to abuses by \"cis men\" when pressed for evidence of harm. She added that Montana already criminalizes sexual assault, indecent exposure, and voyeurism. Halligan also found the law unconstitutionally vague for intersex people and the facilities forced to enforce it. \"At a minimum, the Act does not supply an administrable standard by which all intersex persons may determine their classification,\" she wrote. The ruling relied on a 2026 Montana Supreme Court decision holding that discrimination against transgender people is sex discrimination under the state constitution. Halligan's order doesn't bar the state from enforcing \"otherwise valid and properly tailored laws\" aimed at the same safety concerns. The law's sponsor, Rep. Kerri Seekins-Crowe (R-Billings), joined the case to defend it. After the earlier block, she said she was thankful for a team \"devoted to protecting women's spaces from men who desire to invade them,\" the AP reported.",
       "url": "https://www.rawstory.com/montana-court/",
       "source": "Raw Story",
-      "image": "https://www.rawstory.com/media-library/republican-party-photo-credit-danielfela-shutterstock.jpg?id=67100282&width=1200&height=600&coordinates=0%2C83%2C0%2C84",
-      "publishedAt": "2026-12-15T20:27:31Z",
+      "image": "https://www.rawstory.com/media-library/republican-party-photo-credit-danielfela-shutterstock.jpg?id=67100282&width=980",
+      "publishedAt": "2026-12-15 20:27:31",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
@@ -164,42 +97,41 @@
         "published within 7 days"
       ],
       "stallplusAngle": "Flagged for review (restroom context (3 terms), category terms (1), published within 7 days). \"GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
+      "flaggedAt": "2026-12-16T20:45:56.660Z"
     },
     {
       "provider": "NewsAPI.ai",
-      "title": "Judge denies reducing $1M bond for former Ky. coach accused of secretly recording minors",
-      "description": "Bret Glutting is charged with 16 counts for secretly recording people over multiple years. He pleaded not guilty, and will have a bond hearing on Monday. LEITCHFIELD, Ky. -- A former Grayson County Schools assistant softball coach accused of secretly recording middle schoolers with a hidden camera appeared in court for the first time Tuesday. Bret Glutting, 39, pleaded not guilty and will remain in custody until at least next Monday. Glutting is facing 16 charges (felonies and misdemeanors), including 11 counts of voyeurism and one count of tampering with physical evidence. He is currently being held on a $1 million bond. Glutting is being represented by well-known Louisville-based defense attorney Steve Romines. Romines began to argue for a lower bond on Tuesday. \"He's not a risk to re-offend, and not a risk of flight,\" Romines said to Judge Bruce Butler. Butler asked Commonwealth's Attorney Rick Hardin for a response, and Hardin asked for a specific bond hearing to argue the issue. The judge set a hearing date for Dec. 21 at 9 a.m. to argue for a possible bond reduction. Romines and Hardin both declined to comment after court. During a media briefing on this case on Dec. 4, Leitchfield Police Chief Ian Renfrow said their investigation has shown Glutting hid a camera in the girls restroom at the Grayson County Schools softball complex for \"days.\" Police say they found Glutting also hid at least one other camera in the community as far back as 2023, but they would not say where. \"I'm not going to provide that. Those victims know,\" Renfrow said on Dec. 4.",
-      "url": "https://www.whas11.com/article/news/crime/bret-glutting-former-grayson-county-coach-accused-recording-minors-in-court/417-581d7e28-4493-4aed-a6cc-c63a01073a4e",
-      "source": "whas11.com",
-      "image": "https://media.whas11.com/assets/WHAS/images/bcb20826-e507-4da6-bfb5-12a4d2e9eedc/20261215T195049/bcb20826-e507-4da6-bfb5-12a4d2e9eedc_1140x641.jpg",
-      "publishedAt": "2026-12-15T20:00:36Z",
+      "title": "Ottawa man charged after alleged recordings made in bathroom at west end home",
+      "description": "Police have laid charges against a 59-year-old man in a voyeurism investigation at a home in the city's west end. In a statement, the Ottawa Police Service says officers executed a search warrant at a home on Ridgevalley Drive on Tuesday. Police say they were made aware of allegations the suspect secretly recorded people in a bathroom inside the home without their knowledge or consent. Mark Lacroix, of Ottawa, has been charged for secretly recording a person expecting privacy and mischief. Ottawa police tell CTV News Ottawa the suspect was a tenant at the home where the incidents took place. Police were not able to say how many victims there might be \"given the ongoing nature of the investigation.\" Investigators believe there could be additional victims who have not yet been identified. Police are asking anyone who has lived or visited the residence, and who believes they may have been recorded without their knowledge or consent, to contact investigators. Anyone with information is asked to contact the West Criminal Investigations Section at 613-236-1222, extension 2666 or email westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, extension 3000.",
+      "url": "https://www.ctvnews.ca/ottawa/article/ottawa-man-charged-after-alleged-recordings-made-in-bathroom-at-west-end-home/",
+      "source": "CTVNews",
+      "image": "https://www.ctvnews.ca/resizer/v2/JZJ7X466GRCY7P7GD4CDOZMPJA.jpg?smart=true&auth=e70fd620ecd00632e90b05f5f38275a095e3925cd78605af9c111de7d695d82b&width=1200&height=630",
+      "publishedAt": "2026-12-16T20:02:12Z",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
-      "confidence": 65,
+      "confidence": 55,
       "confidenceLabel": "medium",
       "matchReasons": [
         "restroom context (1 terms)",
         "category terms (2)",
-        "primary topic in title",
         "published within 7 days",
         "multiple category terms"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Judge denies reducing $1M bond for former Ky. coach accused of secretly recording minors\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), published within 7 days, multiple category terms). \"Ottawa man charged after alleged recordings made in bathroom at west end home\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T20:45:56.660Z"
     },
     {
       "provider": "NewsAPI.ai",
-      "title": "West-end Ottawa resident facing charges after voyeurism investigation",
-      "description": "Charges were laid after police searched a residence on Ridgevalley Drive on Dec. 15. An Ottawa man is facing charges after what the Ottawa Police Service described as an investigation into allegations of voyeurism at a residence in the city's west end. In a release, police said the charges were laid following a search of a residence on Ridgevalley Drive earlier on Dec. 15. The investigation began following allegations that an individual had secretly recorded people in a bathroom at the residence without their knowledge or consent, the release said, adding that investigators believed there may be additional victims who had not yet been identified. Police asking anyone who had lived at or visited the residence on Ridgevalley Drive and who believed they may have been recorded without their knowledge or consent to contact the Ottawa Police Service West Criminal Investigations Section by telephone at 613-236-1222, ext. 2666, or by email at westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, ext. 3000.",
-      "url": "https://ottawasun.com/ottawa-news/west-end-ottawa-resident-facing-charges-after-voyeurism-investigation",
-      "source": "Ottawa Sun",
-      "image": "https://ottawacitizen.com/wp-content/uploads/sites/3/2026/12/0412-ops-02.ot_3025313201.jpg",
-      "publishedAt": "2026-12-16T00:46:21Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
+      "title": "A guest finds multiple hidden cameras in their Florida Airbnb",
+      "description": "A family recently checked into a Florida Airbnb and claimed that they found multiple hidden cameras in the house after they noticed two \"fire detectors\" in one room. The situation got hundreds of thousands of views on the Instagram account Fultontoggg, which seems to have been made only to share this situation. Captioning the post, \"The saxophone got louder,\" the creator recorded their find and the subsequent visit by the sheriff's department. In the comments, the creator wrote that their older brother noticed the smoke detectors in a bedroom and cut it down. In the video, the user highlighted multiple white panels that looked like smoke detectors, but on the back it featured text that read, \"Recommend to charge while recording. Plz charge it for 3 hrs before switching it on.\" The video then highlighted a sheriff's deputy taking statements and looking around the house with his partner, and included pictures of another camera that has been found. The community was immediately alarmed by the find, with one user immediately advising, \"Don't call the host first, call Airbnb support and report them. They will be removed from the app for violating policy.\" Fultontoggg responded to the commenter, telling them, \"yup that what the cops also told us to do and we did.\" Airbnb has very strict rules about cameras Airbnb's rules on security cameras, which took effect on April 30, 2024, strictly prohibit hidden cameras in rentals. Hosts are not allowed to have security cameras that monitor interior spaces, including hallways, bedrooms, and bathrooms. However, hosts are allowed to have exterior security cameras, noise decibel monitors, and smart devices if they comply with guidelines and applicable laws. However, hosts must disclose exterior security cameras and recording devices in their listing. According to Super Lawyers, finding a hidden camera in a hotel room or Airbnb can be a violation of privacy and may lead to a lawsuit. Potential legal claims for hidden cameras include intrusion upon seclusion, illegal recording, breach of contract, and intentional infliction of emotional distress. If a hidden camera is discovered, Super Lawyers advises that the person should preserve evidence, report it to the appropriate hosting party, call the police, and consider speaking with an attorney for legal advice. Fultontoggg's viewers was very concerned about how the hidden cameras were likely being used, noting that when a person rents a place, it's with a reasonable expectation of privacy. \"Don't rent if you can't give privacy,\" they wrote. One user alleged that the host was \"Probably live streaming online & making an income off if it! This is scary!\" with another user pointing out that these live streams are called \"IP CAM,\" pointing out that the problem is common. Another person shared that they carry their own Wi-Fi so that they can switch the host's modem off to stay safe from hidden cameras. PC Mag noted that the easiest, most low-tech way to find a camera is to sweep a flashlight in the dark room to catch reflections and slowly search the house. They also suggest looking for glowing and blinking LEDS. Then they recommend checking the mirror by peeking behind it and searching the surface by holding the flashlight up to it to check the reflection. PC Mag notes that on the tech front, guests could use their phone to find cameras if it can detect infrared frequencies. They also advise scanning the Wi-Fi network, using an RF detector, and checking smart home device settings. In their post. Fultontoggg replied to a comment saying that they called Airbnb support and reported the host. Attack of the Fanboy was unable to independently verify the Airbnb host's or Airbnb's side of the story, as this account originates solely from Fultontoggg's Instagram post.",
+      "url": "https://attackofthefanboy.com/news/a-family-checked-into-a-florida-airbnb-and-got-suspicious-of-its-two-fire-detectors-then-they-say-police-found-hidden-cameras-around-the-house/",
+      "source": "Attack of the Fanboy",
+      "image": "https://attackofthefanboy.com/wp-content/uploads/2026/12/Gamurs-Imager-12-16-2026-20-22-photo-by-david-yu.jpg",
+      "publishedAt": "2026-12-16T15:15:00Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
       "confidence": 45,
       "confidenceLabel": "medium",
       "matchReasons": [
@@ -208,8 +140,8 @@
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"West-end Ottawa resident facing charges after voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T05:33:18.178Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"A guest finds multiple hidden cameras in their Florida Airbnb\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T20:45:56.660Z"
     }
   ]
 }
