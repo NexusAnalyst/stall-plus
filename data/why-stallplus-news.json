@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:27:16.850Z",
+  "updatedAt": "2026-12-16T05:33:18.178Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -11,16 +11,16 @@
     "errors": []
   },
   "reviewSummary": {
-    "published": 1,
-    "pending": 1,
-    "rejected": 69,
-    "carriedForward": 1
+    "published": 0,
+    "pending": 7,
+    "rejected": 62,
+    "carriedForward": 0
   },
   "categoryCounts": [
     {
       "id": "bathroom-peeping",
       "label": "Bathroom Peeping / Voyeurism Incidents",
-      "count": 1
+      "count": 0
     },
     {
       "id": "dorm-privacy",
@@ -53,50 +53,163 @@
       "count": 0
     }
   ],
-  "articles": [
+  "articles": [],
+  "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Prairie Grove man pleads guilty to video voyeurism related to hiding in Walmart women's restroom stall | Arkansas Democrat Gazette",
-      "description": "Smith had baby lotion, wine coolers, cellphone with illegal images FAYETTEVILLE -- A Prairie Grove man arrested in a Walmart women's restroom with a bottle of baby lotion, two wine coolers and a cellphone containing images depicting child sexual abuse pleaded guilty Monday afternoon to state charges. Silas Noah Ray Smith, 22, of Summit Street in Prairie Grove pleaded guilty in Washington County Circuit Court to a charge of video voyeurism and received a six-year suspended sentence, according to sentencing documents. Ten counts of possessing child sexual abuse material were dismissed as part of a plea bargain with prosecutors.",
-      "url": "https://www.arkansasonline.com/news/2026/dec/08/prairie-grove-man-pleads-guilty-to-video/",
-      "source": "ArkansasOnline",
-      "image": "https://wehco.media.clients.ellingtoncms.com/imports/adg/photos/214228004_Silas-Smith-cmyk_t600.jpg?4326734cdb8e39baa3579048ef63ad7b451e7676",
-      "publishedAt": "2026-12-08T20:35:00Z",
+      "title": "Ottawa man facing charges after investigation into voyeurism allegations",
+      "description": "Charges laid after search of residence on Ridgevalley Drive, police say An Ottawa man is facing charges following an investigation into allegations of voyeurism at a home in the city's west end. Mark Lacroix, 59, has been charged with mischief and secretly recording a person expecting privacy, the Ottawa Police Service said in a news release Tuesday. Police said officers carried out a search warrant at a residence on Ridgevalley Drive on Dec. 15, after allegations that someone had secretly recorded people in a bathroom without their knowledge or consent. Investigators believe there may be other victims. Police are asking anyone who has either lived at or visited the residence, and who believes they may have been recorded, to contact investigators.",
+      "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-man-facing-charges-after-investigation-into-voyeurism-allegations-9.7463415",
+      "source": "CBC News",
+      "image": "https://i.cbc.ca/ais/1.5998050,1786139370908/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C867%2C487%29%3BResize%3D620",
+      "publishedAt": "2026-12-16T03:21:09Z",
       "category": "Bathroom Peeping / Voyeurism Incidents",
       "categoryId": "bathroom-peeping",
       "priority": 1,
-      "confidence": 75,
-      "confidenceLabel": "high",
+      "confidence": 65,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Ottawa man facing charges after investigation into voyeurism allegations\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Ottawa man facing charges after investigation into voyeurism allegations",
+      "description": "An Ottawa man is facing charges following an investigation into allegations of voyeurism at a home in the city's west end. Mark Lacroix, 59, has been charged with mischief and secretly recording a person expecting privacy, the Ottawa Police Service said in a news release Tuesday. Police said officers carried out a search warrant at a residence on Ridgevalley Drive on Dec. 15, after allegations that someone had secretly recorded people in a bathroom without their knowledge or consent. Investigators believe there may be other victims. Police are asking anyone who has either lived at or visited the residence, and who believes they may have been recorded, to contact investigators.",
+      "url": "https://ca.news.yahoo.com/ottawa-man-facing-charges-investigation-031417894.html",
+      "source": "Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/73b4907ef3e2d0a151705f1b0bc83a233f8529059ca2739708074734a49c2bdd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbc.ca%2F6f6b14759052b916e14a032971e64271.jpg_up.jpg",
+      "publishedAt": "2026-12-16T03:14:17Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Ottawa man facing charges after investigation into voyeurism allegations\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "West-end Ottawa resident facing charges after voyeurism investigation",
+      "description": "An Ottawa man is facing charges after what the Ottawa Police Service described as an investigation into allegations of voyeurism at a residence in the city's west end. Mark Lacroix, 59, of Ottawa, was to appear in court on Tuesday on charges of secretly recording a person expecting privacy and mischief. In a release, police said the charges were laid following a search of a residence on Ridgevalley Drive earlier on Dec. 15. Recommended The investigation began following allegations that an individual had secretly recorded people in a bathroom at the residence without their knowledge or consent, the release said, adding that investigators believed there may be additional victims who had not yet been identified. Police asking anyone who had lived at or visited the residence on Ridgevalley Drive and who believed they may have been recorded without their knowledge or consent to contact the Ottawa Police Service West Criminal Investigations Section by telephone at 613-236-1222, ext. 2666, or by email at westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, ext. 3000.",
+      "url": "https://ca.news.yahoo.com/west-end-ottawa-resident-facing-004621161.html",
+      "source": "Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/504b5967a43e520d746af9d0e3ac663a4724fbf078bc44c8a61467f808f9fb26/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fottawa_citizen_articles_747%2F9a035e582d949ffb68267482322503b5.jpg_up.jpg",
+      "publishedAt": "2026-12-16T00:46:21Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"West-end Ottawa resident facing charges after voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill",
+      "description": "A Montana judge struck down the state's Republican-backed law restricting transgender and intersex people's bathroom access, finding it unconstitutional, court records show. District Judge Leslie Halligan on Monday permanently blocked House Bill 121, which required public buildings, schools, prisons, and domestic violence shelters to designate restrooms, changing rooms, and sleeping quarters by sex, defined by biological markers present at birth. Halligan ruled the law violates the Montana Constitution's guarantees of equal protection, privacy, and due process. Gov. Greg Gianforte signed the law in March 2025, and the ACLU of Montana sued the same day on behalf of five transgender and intersex residents, the Daily Montanan reported. Missoula County later joined the case. Halligan had already blocked the law while the case proceeded. The state argued the law protects women and girls in intimate spaces. Halligan agreed those interests are important but said the state never proved transgender people threaten them. \"Defendants identify no evidence that transgender women, as a class, pose a heightened risk of abuse, harassment, sexual assault, or violence in women's facilities,\" she wrote. At oral argument, she noted, the state pointed to athletic data and to abuses by \"cis men\" when pressed for evidence of harm. She added that Montana already criminalizes sexual assault, indecent exposure, and voyeurism. Halligan also found the law unconstitutionally vague for intersex people and the facilities forced to enforce it. \"At a minimum, the Act does not supply an administrable standard by which all intersex persons may determine their classification,\" she wrote. The ruling relied on a 2026 Montana Supreme Court decision holding that discrimination against transgender people is sex discrimination under the state constitution. Halligan's order doesn't bar the state from enforcing \"otherwise valid and properly tailored laws\" aimed at the same safety concerns. The law's sponsor, Rep. Kerri Seekins-Crowe (R-Billings), joined the case to defend it. After the earlier block, she said she was thankful for a team \"devoted to protecting women's spaces from men who desire to invade them,\" the AP reported. The post GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill appeared first on Raw Story.",
+      "url": "https://dnyuz.com/2026/12/15/gops-bathroom-gimmick-dealt-a-crushing-blow-after-judge-incinerates-red-state-bill/",
+      "source": "DNyuz",
+      "image": "https://dnyuz.com/wp-content/uploads/2026/12/1797366486_republican-party-photo-credit-danielfela-shutterstock-1024x512.jpg",
+      "publishedAt": "2026-12-15T20:28:43Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
+      "confidenceLabel": "medium",
       "matchReasons": [
         "restroom context (3 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (3 terms), category terms (1), published within 7 days). \"GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill",
+      "description": "A Montana judge struck down the state's Republican-backed law restricting transgender and intersex people's bathroom access, finding it unconstitutional, court records show. District Judge Leslie Halligan on Monday permanently blocked House Bill 121, which required public buildings, schools, prisons, and domestic violence shelters to designate restrooms, changing rooms, and sleeping quarters by sex, defined by biological markers present at birth. Halligan ruled the law violates the Montana Constitution's guarantees of equal protection, privacy, and due process. Gov. Greg Gianforte signed the law in March 2025, and the ACLU of Montana sued the same day on behalf of five transgender and intersex residents, the Daily Montanan reported. Missoula County later joined the case. Halligan had already blocked the law while the case proceeded. The state argued the law protects women and girls in intimate spaces. Halligan agreed those interests are important but said the state never proved transgender people threaten them. \"Defendants identify no evidence that transgender women, as a class, pose a heightened risk of abuse, harassment, sexual assault, or violence in women's facilities,\" she wrote. At oral argument, she noted, the state pointed to athletic data and to abuses by \"cis men\" when pressed for evidence of harm. She added that Montana already criminalizes sexual assault, indecent exposure, and voyeurism. Halligan also found the law unconstitutionally vague for intersex people and the facilities forced to enforce it. \"At a minimum, the Act does not supply an administrable standard by which all intersex persons may determine their classification,\" she wrote. The ruling relied on a 2026 Montana Supreme Court decision holding that discrimination against transgender people is sex discrimination under the state constitution. Halligan's order doesn't bar the state from enforcing \"otherwise valid and properly tailored laws\" aimed at the same safety concerns. The law's sponsor, Rep. Kerri Seekins-Crowe (R-Billings), joined the case to defend it. After the earlier block, she said she was thankful for a team \"devoted to protecting women's spaces from men who desire to invade them,\" the AP reported.",
+      "url": "https://www.rawstory.com/montana-court/",
+      "source": "Raw Story",
+      "image": "https://www.rawstory.com/media-library/republican-party-photo-credit-danielfela-shutterstock.jpg?id=67100282&width=1200&height=600&coordinates=0%2C83%2C0%2C84",
+      "publishedAt": "2026-12-15T20:27:31Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (3 terms)",
+        "category terms (1)",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (3 terms), category terms (1), published within 7 days). \"GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Judge denies reducing $1M bond for former Ky. coach accused of secretly recording minors",
+      "description": "Bret Glutting is charged with 16 counts for secretly recording people over multiple years. He pleaded not guilty, and will have a bond hearing on Monday. LEITCHFIELD, Ky. -- A former Grayson County Schools assistant softball coach accused of secretly recording middle schoolers with a hidden camera appeared in court for the first time Tuesday. Bret Glutting, 39, pleaded not guilty and will remain in custody until at least next Monday. Glutting is facing 16 charges (felonies and misdemeanors), including 11 counts of voyeurism and one count of tampering with physical evidence. He is currently being held on a $1 million bond. Glutting is being represented by well-known Louisville-based defense attorney Steve Romines. Romines began to argue for a lower bond on Tuesday. \"He's not a risk to re-offend, and not a risk of flight,\" Romines said to Judge Bruce Butler. Butler asked Commonwealth's Attorney Rick Hardin for a response, and Hardin asked for a specific bond hearing to argue the issue. The judge set a hearing date for Dec. 21 at 9 a.m. to argue for a possible bond reduction. Romines and Hardin both declined to comment after court. During a media briefing on this case on Dec. 4, Leitchfield Police Chief Ian Renfrow said their investigation has shown Glutting hid a camera in the girls restroom at the Grayson County Schools softball complex for \"days.\" Police say they found Glutting also hid at least one other camera in the community as far back as 2023, but they would not say where. \"I'm not going to provide that. Those victims know,\" Renfrow said on Dec. 4.",
+      "url": "https://www.whas11.com/article/news/crime/bret-glutting-former-grayson-county-coach-accused-recording-minors-in-court/417-581d7e28-4493-4aed-a6cc-c63a01073a4e",
+      "source": "whas11.com",
+      "image": "https://media.whas11.com/assets/WHAS/images/bcb20826-e507-4da6-bfb5-12a4d2e9eedc/20261215T195049/bcb20826-e507-4da6-bfb5-12a4d2e9eedc_1140x641.jpg",
+      "publishedAt": "2026-12-15T20:00:36Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (2)",
+        "primary topic in title",
+        "published within 7 days",
+        "multiple category terms"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Judge denies reducing $1M bond for former Ky. coach accused of secretly recording minors\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "West-end Ottawa resident facing charges after voyeurism investigation",
+      "description": "Charges were laid after police searched a residence on Ridgevalley Drive on Dec. 15. An Ottawa man is facing charges after what the Ottawa Police Service described as an investigation into allegations of voyeurism at a residence in the city's west end. In a release, police said the charges were laid following a search of a residence on Ridgevalley Drive earlier on Dec. 15. The investigation began following allegations that an individual had secretly recorded people in a bathroom at the residence without their knowledge or consent, the release said, adding that investigators believed there may be additional victims who had not yet been identified. Police asking anyone who had lived at or visited the residence on Ridgevalley Drive and who believed they may have been recorded without their knowledge or consent to contact the Ottawa Police Service West Criminal Investigations Section by telephone at 613-236-1222, ext. 2666, or by email at westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, ext. 3000.",
+      "url": "https://ottawasun.com/ottawa-news/west-end-ottawa-resident-facing-charges-after-voyeurism-investigation",
+      "source": "Ottawa Sun",
+      "image": "https://ottawacitizen.com/wp-content/uploads/sites/3/2026/12/0412-ops-02.ot_3025313201.jpg",
+      "publishedAt": "2026-12-16T00:46:21Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
         "category terms (1)",
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Visible stall gaps turn routine restroom use into a privacy risk. \"Prairie Grove man pleads guilty to video voyeurism related to hiding in Walmart women's restroom stall | Arkansas Democrat Gazette\" supports messaging around dignity, sightline coverage, and practical restroom upgrades without renovation work."
-    }
-  ],
-  "pendingReview": [
-    {
-      "provider": "NewsAPI.ai",
-      "title": "Ithaca band teacher facing child porn charges found dead in Broome County Jail",
-      "description": "TOWN OF DICKINSON, N.Y. (WROC) -- A 32-year-old Ithaca middle school band director accused of possessing thousands of images and videos of child sexual abuse material, including hidden-camera footage of students in a school bathroom, was found dead in his Broome County Jail cell Sunday morning. The Groton man, Malik Clanton, had appeared in federal court days earlier on charges of receiving and possessing child pornography. The Broome County Sheriff's Office is investigating his death as an apparent suicide. Clanton was found unresponsive in his cell around 8:34 a.m. Dec. 13. Deputies and emergency personnel attempted life-saving measures, including CPR and the use of a defibrillator, but were unsuccessful. Clanton was pronounced dead at 8:49 a.m. The Broome County Medical Examiner's Office will perform an autopsy. The investigation remains ongoing. According to court documents, the investigation began after the FBI received a referral from a cryptocurrency exchange and financial platform regarding alleged transactions involving a website known to host child sexual abuse material. During an interview with federal agents and a New York State Police investigator on Dec. 7, Clanton allegedly admitted to using cryptocurrency to purchase access to the website. Court documents state that he also told investigators there was a substantial amount of child sexual abuse material on his cellphone and other devices at his residence. Investigators found a hidden folder on Clanton's cellphone containing images and videos that appeared to have been recorded using a hidden camera. According to court documents, some of the footage depicted middle school-aged children using a bathroom stall. On Dec. 8, FBI agents went to Boynton Middle School in Ithaca, where Clanton worked as a band director. Investigators identified a bathroom inside the school that matched the one shown in the images and videos recovered from his phone. The FBI also reported finding thousands of images and videos depicting child sexual abuse material on a hard drive at Clanton's residence, including material depicting sexual activity between adults and children. The Ithaca City School District confirmed that an employee at Boynton Middle School had been arrested in connection with allegations involving child sexual abuse material. The district said the employee was placed on administrative leave and would be prohibited from school grounds, district-sponsored events and contact with students if released from custody. The district also said counselors, social workers and other support professionals were available to students and staff. It added that it was cooperating with authorities to determine whether any involvement occurred within the school district. Tompkins County District Attorney Matthew Van Houten said his office was working with federal prosecutors as the case progressed. Clanton was facing between 25 and 40 years in prison and fines of up to $500,000 if convicted, according to the information provided by authorities. He also would have been required to register as a sex offender. The federal charges were pending at the time of his death.",
-      "url": "https://www.rochesterfirst.com/new-york-state/ithaca-band-teacher-facing-child-porn-charges-found-dead-in-broome-county-jail/",
-      "source": "RochesterFirst",
-      "image": "https://www.rochesterfirst.com/wp-content/uploads/sites/66/2026/12/177e6a914267daa053a986afebe618c6.png_up.webp?strip=1&w=640",
-      "publishedAt": "2026-12-14T21:42:52Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 50,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (2 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), published within 7 days). \"Ithaca band teacher facing child porn charges found dead in Broome County Jail\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-15T09:27:16.850Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"West-end Ottawa resident facing charges after voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-16T05:33:18.178Z"
     }
   ]
 }
