@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:45:56.660Z",
+  "updatedAt": "2026-12-17T17:38:18.602Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,8 +12,8 @@
   },
   "reviewSummary": {
     "published": 0,
-    "pending": 4,
-    "rejected": 66,
+    "pending": 2,
+    "rejected": 68,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -57,78 +57,34 @@
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Police believe more victims possible in west end voyeurism investigation",
-      "description": "A 59-year-old man is facing a pair of charges after Ottawa police investigated a voyeurism incident at a home in the west end. Officials said that they received a report that a person was secretly recording others in a bathroom at a house without their knowledge or consent. Following the allegation, police gathered enough evidence to obtain a search warrant at a home on Ridgevalley Drive in the Bayshore community. As a result, Mark Lacroix was charged with secretly record person expecting privacy and mischief. He appeared in court on Dec. 15. Police believe there are more victims who have not come forward. They are asking anyone who has lived or visited a house on Ridgevalley Drive to contact officers.",
-      "url": "https://ottawa.citynews.ca/2026/12/16/police-believe-more-victims-possible-in-west-end-voyeurism-investigation/",
-      "source": "CityNews Ottawa",
-      "image": "https://ottawa.citynews.ca/wp-content/blogs.dir/sites/4/2024/03/25/TitleCard_Cities_Ottawa_1920x1080.jpg",
-      "publishedAt": "2026-12-16T15:15:34Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
+      "title": "Hillsborough Man Charged in Hidden Camera Case Involving Kids",
+      "description": "A 13-year-old girl visiting a Port Hueneme home in 2024 noticed an application displaying a still image of herself wearing a sweater while playing a game on Martinov's cellphone. That unsettling discovery set off a federal investigation that has now ended in the arrest of a 56-year-old former teacher and trampoline park manager, who faces charges tied to recordings of her and two other children. According to KTLA, the girl found a device resembling an iPhone charging dock that she believed contained a hidden camera. She photographed the device, contacted her mother and left the home with a relative, prompting investigators to open a case on July 25, 2024, in Port Hueneme. The man now identified as Jeffrey Aaron Martinov allegedly texted her the following day, describing the incident as an unintended mistake, per an FBI affidavit cited by the outlet. Investigators searched Martinov's home and car under a warrant and seized several electronic devices, the station reports. Inside his car, they say they found a charging dock containing a hidden camera. On a storage drive, they located a recording of the 13-year-old changing into her swimsuit, along with about 15 clips apparently showing the same bathroom visit by a child believed to be around 7 years old. A laptop reportedly held roughly 14 more bathroom recordings involving another child about 11 years old, with some recordings showing the same events from different angles. A Separate Hillsborough Property Comes Into View The case widened beyond Port Hueneme. Investigators also reported finding video images of two other children, around ages 7 and 11, undressing, showering or using the toilet. Authorities say they found more than 1,000 images of preteen girls on Martinov's computer, many of them sexually exploitative, the Chronicle reported, with child sexual abuse material also turning up on other devices tied to him. City and federal officers took Martinov into custody on Nov. 12 in Northern California, and patrol officers along with a drone assisted with a separate operation on the 1700 block of Manor Drive in Hillsborough. From Classrooms to a Trampoline Park Before his arrest, Martinov had spent roughly two decades teaching at Southern California high schools and middle schools, according to KTLA. He also worked as a tutor and youth Scrabble coach, a role his LinkedIn profile says spanned 13 years, per the Chronicle. His employment history includes stints at a Sky Zone location in Thousand Oaks before he most recently managed operations at Sky Zone's trampoline park in San Carlos, the Chronicle reported. Martinov remained in custody after his initial court appearance, and a federal court filing dated Nov. 18 ordered him transferred to the Central District of California, per KTLA. The U.S. Attorney's Office has indicted him on five counts of producing child sexual abuse material and two counts of possessing it. Potential Penalties and Ongoing Investigation If convicted as charged, Martinov faces a mandatory minimum sentence of 15 years and a statutory maximum of 30 years in federal prison, according to the Justice Department, which also identified him as Jeffrey Aaron Martinov, 56, of Hillsborough, California, facing the five production counts and two possession counts. The FBI and the Port Hueneme Police Department are both investigating the case, KTLA reports. The available court record reflects charges and an ongoing federal case rather than a conviction, and no outcome has been reported. Investigators have not disclosed further details about the identities of the children involved beyond their approximate ages.",
+      "url": "https://hoodline.com/2026/12/hillsborough-man-charged-after-girl-13-spots-hidden-camera-feed-on-phone/",
+      "source": "Hoodline",
+      "image": "https://img.hoodline.com/2026/12/hillsborough-man-charged-after-girl-13-spots-hidden-camera-feed-on-phone.webp",
+      "publishedAt": "2026-12-17T15:59:44Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 60,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (2)",
+        "restroom context (2 terms)",
+        "category terms (1)",
         "primary topic in title",
-        "published within 7 days",
-        "multiple category terms"
+        "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), primary topic in title, published within 7 days, multiple category terms). \"Police believe more victims possible in west end voyeurism investigation\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T20:45:56.660Z"
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Hillsborough Man Charged in Hidden Camera Case Involving Kids\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-17T17:38:18.602Z"
     },
     {
       "provider": "NewsData.io",
-      "title": "GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill",
-      "description": "A Montana judge struck down the state's Republican-backed law restricting transgender and intersex people's bathroom access, finding it unconstitutional, court records show. District Judge Leslie Halligan on Monday permanently blocked House Bill 121, which required public buildings, schools, prisons, and domestic violence shelters to designate restrooms, changing rooms, and sleeping quarters by sex, defined by biological markers present at birth. Halligan ruled the law violates the Montana Constitution's guarantees of equal protection, privacy, and due process. Gov. Greg Gianforte signed the law in March 2025, and the ACLU of Montana sued the same day on behalf of five transgender and intersex residents, the Daily Montanan reported. Missoula County later joined the case. Halligan had already blocked the law while the case proceeded. The state argued the law protects women and girls in intimate spaces. Halligan agreed those interests are important but said the state never proved transgender people threaten them. \"Defendants identify no evidence that transgender women, as a class, pose a heightened risk of abuse, harassment, sexual assault, or violence in women's facilities,\" she wrote. At oral argument, she noted, the state pointed to athletic data and to abuses by \"cis men\" when pressed for evidence of harm. She added that Montana already criminalizes sexual assault, indecent exposure, and voyeurism. Halligan also found the law unconstitutionally vague for intersex people and the facilities forced to enforce it. \"At a minimum, the Act does not supply an administrable standard by which all intersex persons may determine their classification,\" she wrote. The ruling relied on a 2026 Montana Supreme Court decision holding that discrimination against transgender people is sex discrimination under the state constitution. Halligan's order doesn't bar the state from enforcing \"otherwise valid and properly tailored laws\" aimed at the same safety concerns. The law's sponsor, Rep. Kerri Seekins-Crowe (R-Billings), joined the case to defend it. After the earlier block, she said she was thankful for a team \"devoted to protecting women's spaces from men who desire to invade them,\" the AP reported.",
-      "url": "https://www.rawstory.com/montana-court/",
-      "source": "Raw Story",
-      "image": "https://www.rawstory.com/media-library/republican-party-photo-credit-danielfela-shutterstock.jpg?id=67100282&width=980",
-      "publishedAt": "2026-12-15 20:27:31",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 65,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (3 terms)",
-        "category terms (1)",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (3 terms), category terms (1), published within 7 days). \"GOP's bathroom gimmick dealt a crushing blow after judge incinerates red state bill\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T20:45:56.660Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "Ottawa man charged after alleged recordings made in bathroom at west end home",
-      "description": "Police have laid charges against a 59-year-old man in a voyeurism investigation at a home in the city's west end. In a statement, the Ottawa Police Service says officers executed a search warrant at a home on Ridgevalley Drive on Tuesday. Police say they were made aware of allegations the suspect secretly recorded people in a bathroom inside the home without their knowledge or consent. Mark Lacroix, of Ottawa, has been charged for secretly recording a person expecting privacy and mischief. Ottawa police tell CTV News Ottawa the suspect was a tenant at the home where the incidents took place. Police were not able to say how many victims there might be \"given the ongoing nature of the investigation.\" Investigators believe there could be additional victims who have not yet been identified. Police are asking anyone who has lived or visited the residence, and who believes they may have been recorded without their knowledge or consent, to contact investigators. Anyone with information is asked to contact the West Criminal Investigations Section at 613-236-1222, extension 2666 or email westcriminalinvestigations@ottawapolice.ca. Anonymous tips can be provided through the OPS temporary anonymous tip line at 613-236-1222, extension 3000.",
-      "url": "https://www.ctvnews.ca/ottawa/article/ottawa-man-charged-after-alleged-recordings-made-in-bathroom-at-west-end-home/",
-      "source": "CTVNews",
-      "image": "https://www.ctvnews.ca/resizer/v2/JZJ7X466GRCY7P7GD4CDOZMPJA.jpg?smart=true&auth=e70fd620ecd00632e90b05f5f38275a095e3925cd78605af9c111de7d695d82b&width=1200&height=630",
-      "publishedAt": "2026-12-16T20:02:12Z",
-      "category": "Bathroom Peeping / Voyeurism Incidents",
-      "categoryId": "bathroom-peeping",
-      "priority": 1,
-      "confidence": 55,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (2)",
-        "published within 7 days",
-        "multiple category terms"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (2), published within 7 days, multiple category terms). \"Ottawa man charged after alleged recordings made in bathroom at west end home\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T20:45:56.660Z"
-    },
-    {
-      "provider": "NewsAPI.ai",
-      "title": "A guest finds multiple hidden cameras in their Florida Airbnb",
-      "description": "A family recently checked into a Florida Airbnb and claimed that they found multiple hidden cameras in the house after they noticed two \"fire detectors\" in one room. The situation got hundreds of thousands of views on the Instagram account Fultontoggg, which seems to have been made only to share this situation. Captioning the post, \"The saxophone got louder,\" the creator recorded their find and the subsequent visit by the sheriff's department. In the comments, the creator wrote that their older brother noticed the smoke detectors in a bedroom and cut it down. In the video, the user highlighted multiple white panels that looked like smoke detectors, but on the back it featured text that read, \"Recommend to charge while recording. Plz charge it for 3 hrs before switching it on.\" The video then highlighted a sheriff's deputy taking statements and looking around the house with his partner, and included pictures of another camera that has been found. The community was immediately alarmed by the find, with one user immediately advising, \"Don't call the host first, call Airbnb support and report them. They will be removed from the app for violating policy.\" Fultontoggg responded to the commenter, telling them, \"yup that what the cops also told us to do and we did.\" Airbnb has very strict rules about cameras Airbnb's rules on security cameras, which took effect on April 30, 2024, strictly prohibit hidden cameras in rentals. Hosts are not allowed to have security cameras that monitor interior spaces, including hallways, bedrooms, and bathrooms. However, hosts are allowed to have exterior security cameras, noise decibel monitors, and smart devices if they comply with guidelines and applicable laws. However, hosts must disclose exterior security cameras and recording devices in their listing. According to Super Lawyers, finding a hidden camera in a hotel room or Airbnb can be a violation of privacy and may lead to a lawsuit. Potential legal claims for hidden cameras include intrusion upon seclusion, illegal recording, breach of contract, and intentional infliction of emotional distress. If a hidden camera is discovered, Super Lawyers advises that the person should preserve evidence, report it to the appropriate hosting party, call the police, and consider speaking with an attorney for legal advice. Fultontoggg's viewers was very concerned about how the hidden cameras were likely being used, noting that when a person rents a place, it's with a reasonable expectation of privacy. \"Don't rent if you can't give privacy,\" they wrote. One user alleged that the host was \"Probably live streaming online & making an income off if it! This is scary!\" with another user pointing out that these live streams are called \"IP CAM,\" pointing out that the problem is common. Another person shared that they carry their own Wi-Fi so that they can switch the host's modem off to stay safe from hidden cameras. PC Mag noted that the easiest, most low-tech way to find a camera is to sweep a flashlight in the dark room to catch reflections and slowly search the house. They also suggest looking for glowing and blinking LEDS. Then they recommend checking the mirror by peeking behind it and searching the surface by holding the flashlight up to it to check the reflection. PC Mag notes that on the tech front, guests could use their phone to find cameras if it can detect infrared frequencies. They also advise scanning the Wi-Fi network, using an RF detector, and checking smart home device settings. In their post. Fultontoggg replied to a comment saying that they called Airbnb support and reported the host. Attack of the Fanboy was unable to independently verify the Airbnb host's or Airbnb's side of the story, as this account originates solely from Fultontoggg's Instagram post.",
-      "url": "https://attackofthefanboy.com/news/a-family-checked-into-a-florida-airbnb-and-got-suspicious-of-its-two-fire-detectors-then-they-say-police-found-hidden-cameras-around-the-house/",
-      "source": "Attack of the Fanboy",
-      "image": "https://attackofthefanboy.com/wp-content/uploads/2026/12/Gamurs-Imager-12-16-2026-20-22-photo-by-david-yu.jpg",
-      "publishedAt": "2026-12-16T15:15:00Z",
+      "title": "Girl's discovery of hidden camera leads to arrest of former California teacher",
+      "description": "A former teacher who went on to manage trampoline parks has been indicted on federal charges after investigators say they found hidden-camera recordings of children in bathrooms, including one as young as 7. An investigation into Jeffrey Aaron Martinov, 56, of Hillsborough, began July 25, 2024, when a 13-year-old girl who regarded Martinov as an [...]",
+      "url": "https://ktla.com/news/california/girls-discovery-of-hidden-camera-leads-to-arrest-of-former-california-teacher/",
+      "source": "Ktla5",
+      "image": "https://ktla.com/wp-content/uploads/sites/4/2022/03/GettyImages-659744140-1.jpg?w=900",
+      "publishedAt": "2026-12-17 00:29:51",
       "category": "Hidden Cameras in Public Spaces",
       "categoryId": "hidden-cameras",
       "priority": 3,
@@ -140,8 +96,8 @@
         "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"A guest finds multiple hidden cameras in their Florida Airbnb\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-16T20:45:56.660Z"
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Girl's discovery of hidden camera leads to arrest of former California teacher\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-17T17:38:18.602Z"
     }
   ]
 }
