@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:38:18.602Z",
+  "updatedAt": "2026-12-18T17:22:27.406Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,8 +12,8 @@
   },
   "reviewSummary": {
     "published": 0,
-    "pending": 2,
-    "rejected": 68,
+    "pending": 1,
+    "rejected": 67,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -57,47 +57,24 @@
   "pendingReview": [
     {
       "provider": "NewsAPI.ai",
-      "title": "Hillsborough Man Charged in Hidden Camera Case Involving Kids",
-      "description": "A 13-year-old girl visiting a Port Hueneme home in 2024 noticed an application displaying a still image of herself wearing a sweater while playing a game on Martinov's cellphone. That unsettling discovery set off a federal investigation that has now ended in the arrest of a 56-year-old former teacher and trampoline park manager, who faces charges tied to recordings of her and two other children. According to KTLA, the girl found a device resembling an iPhone charging dock that she believed contained a hidden camera. She photographed the device, contacted her mother and left the home with a relative, prompting investigators to open a case on July 25, 2024, in Port Hueneme. The man now identified as Jeffrey Aaron Martinov allegedly texted her the following day, describing the incident as an unintended mistake, per an FBI affidavit cited by the outlet. Investigators searched Martinov's home and car under a warrant and seized several electronic devices, the station reports. Inside his car, they say they found a charging dock containing a hidden camera. On a storage drive, they located a recording of the 13-year-old changing into her swimsuit, along with about 15 clips apparently showing the same bathroom visit by a child believed to be around 7 years old. A laptop reportedly held roughly 14 more bathroom recordings involving another child about 11 years old, with some recordings showing the same events from different angles. A Separate Hillsborough Property Comes Into View The case widened beyond Port Hueneme. Investigators also reported finding video images of two other children, around ages 7 and 11, undressing, showering or using the toilet. Authorities say they found more than 1,000 images of preteen girls on Martinov's computer, many of them sexually exploitative, the Chronicle reported, with child sexual abuse material also turning up on other devices tied to him. City and federal officers took Martinov into custody on Nov. 12 in Northern California, and patrol officers along with a drone assisted with a separate operation on the 1700 block of Manor Drive in Hillsborough. From Classrooms to a Trampoline Park Before his arrest, Martinov had spent roughly two decades teaching at Southern California high schools and middle schools, according to KTLA. He also worked as a tutor and youth Scrabble coach, a role his LinkedIn profile says spanned 13 years, per the Chronicle. His employment history includes stints at a Sky Zone location in Thousand Oaks before he most recently managed operations at Sky Zone's trampoline park in San Carlos, the Chronicle reported. Martinov remained in custody after his initial court appearance, and a federal court filing dated Nov. 18 ordered him transferred to the Central District of California, per KTLA. The U.S. Attorney's Office has indicted him on five counts of producing child sexual abuse material and two counts of possessing it. Potential Penalties and Ongoing Investigation If convicted as charged, Martinov faces a mandatory minimum sentence of 15 years and a statutory maximum of 30 years in federal prison, according to the Justice Department, which also identified him as Jeffrey Aaron Martinov, 56, of Hillsborough, California, facing the five production counts and two possession counts. The FBI and the Port Hueneme Police Department are both investigating the case, KTLA reports. The available court record reflects charges and an ongoing federal case rather than a conviction, and no outcome has been reported. Investigators have not disclosed further details about the identities of the children involved beyond their approximate ages.",
-      "url": "https://hoodline.com/2026/12/hillsborough-man-charged-after-girl-13-spots-hidden-camera-feed-on-phone/",
-      "source": "Hoodline",
-      "image": "https://img.hoodline.com/2026/12/hillsborough-man-charged-after-girl-13-spots-hidden-camera-feed-on-phone.webp",
-      "publishedAt": "2026-12-17T15:59:44Z",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 60,
+      "title": "Cleaner sentenced after hiding camera in Queens' shower",
+      "description": "The man admitted to using the camera several times, and police found seven images taken in the room of multiple victims A cleaner at Queens' College Cambridge has been sentenced to 18 months in prison, after he used a spy pen to hide a camera in an accommodation shower room. 70-year-old Michael Turner pleaded guilty to voyeurism at Cambridge Magistrates' Court, admitting to using the camera multiple times. Last Tuesday (08/12), Turner was sentenced to 18 weeks in prison, and suspended for 18 months. A man using the communal bathroom first spotted the pen - which police say Turner bought from Temu - on 23 February, prompting a police investigation. The man found that the pen contained a camera and an SD card. The next day, Turner admitted to having put the pen in the shower, with the intention of secretly filming someone. Police officers discovered seven images of multiple victims that Turner had taken in the bathroom using the pen. They also found 163 images of people in bathrooms, toilets, changing rooms, and living spaces on his tablet, which he had downloaded from the internet. Turner, from Littleport, near Ely, pleaded guilty to five counts of voyeurism recording a private act and four counts of voyeurism installing equipment. One Queens' student told Varsity the incident was \"a very scary thing to happen in a time when victims of sexual violence are already not believed\". Students at the College were made aware of the case in March, with an email from the College saying: \"There has been an incident in an external college property involving a recording device and a report has been made to the Police and they are investigating. The College is assisting the Police.\" The College sent a further email on Monday (14/12), which said: \"Following the College's staff disciplinary procedures, the individual was immediately dismissed. Subsequently, the police proceeded to issue charges. The College and its members cooperated fully with the police during their investigation. \"This has been a difficult and distressing case. We ask that everyone avoids speculation that might cause unnecessary distress to those involved, and to protect their privacy.\" The email continued: \"We applaud the courage shown by the victims in this case, which enabled a full police investigation and a successful conviction.\" Detective Constable Chloe Beamiss described Turner's actions as a \"calculated invasion of privacy,\" given that he deliberately hid a camera \"in a place where people would reasonably expect to be alone and unobserved\". In addition to the suspended prison sentence - which effectively means he will avoid prison if he does not break the law in the next 18 months - Turner was also given a five year sexual harm prevention order.",
+      "url": "https://www.varsity.co.uk/news/32580",
+      "source": "Varsity Online",
+      "image": "https://www.varsity.co.uk/sharingimage/32580.jpg?store=56097",
+      "publishedAt": "2026-12-18T02:00:00Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 65,
       "confidenceLabel": "medium",
       "matchReasons": [
-        "restroom context (2 terms)",
+        "restroom context (5 terms)",
         "category terms (1)",
-        "primary topic in title",
         "published within 7 days"
       ],
-      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Hillsborough Man Charged in Hidden Camera Case Involving Kids\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-17T17:38:18.602Z"
-    },
-    {
-      "provider": "NewsData.io",
-      "title": "Girl's discovery of hidden camera leads to arrest of former California teacher",
-      "description": "A former teacher who went on to manage trampoline parks has been indicted on federal charges after investigators say they found hidden-camera recordings of children in bathrooms, including one as young as 7. An investigation into Jeffrey Aaron Martinov, 56, of Hillsborough, began July 25, 2024, when a 13-year-old girl who regarded Martinov as an [...]",
-      "url": "https://ktla.com/news/california/girls-discovery-of-hidden-camera-leads-to-arrest-of-former-california-teacher/",
-      "source": "Ktla5",
-      "image": "https://ktla.com/wp-content/uploads/sites/4/2022/03/GettyImages-659744140-1.jpg?w=900",
-      "publishedAt": "2026-12-17 00:29:51",
-      "category": "Hidden Cameras in Public Spaces",
-      "categoryId": "hidden-cameras",
-      "priority": 3,
-      "confidence": 45,
-      "confidenceLabel": "medium",
-      "matchReasons": [
-        "restroom context (1 terms)",
-        "category terms (1)",
-        "primary topic in title",
-        "published within 7 days"
-      ],
-      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Girl's discovery of hidden camera leads to arrest of former California teacher\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
-      "flaggedAt": "2026-12-17T17:38:18.602Z"
+      "stallplusAngle": "Flagged for review (restroom context (5 terms), category terms (1), published within 7 days). \"Cleaner sentenced after hiding camera in Queens' shower\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-18T17:22:27.406Z"
     }
   ]
 }
