@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:30:14.549Z",
+  "updatedAt": "2026-12-20T16:48:43.348Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,8 +13,8 @@
   "reviewSummary": {
     "published": 2,
     "pending": 0,
-    "rejected": 54,
-    "carriedForward": 0
+    "rejected": 65,
+    "carriedForward": 2
   },
   "categoryCounts": [
     {
@@ -58,8 +58,8 @@
       "provider": "NewsAPI.ai",
       "title": "Long-time teacher accused of installing hidden bathroom cameras to record children",
       "description": "The Brief * A Southern California man has been indicted on federal charges alleging he used hidden bathroom cameras to record children. * He faces five counts of production and two counts of possession of child pornography following an investigation tied to a July 2024 incident in Port Hueneme. * It's unclear how many victims were recorded or where all recordings were made beyond the dozens of bathroom videos and devices cited in the indictment. A Southern California man has been charged with five counts of child pornography and two counts of possession of child pornography over allegations he installed hidden cameras in bathrooms to record minors, according to the Justice Department. What we know: Court documents state 56-year-old Jeffrey Aaron Martinov of Hillsborough is a former long-time Southern California middle and high school teacher and tutor who has also worked as a trampoline park manager and a youth Scrabble coach. Investigators say the case came to light in July 2024 after a 13-year-old girl visited Martinov at his then-home in Port Hueneme and, while playing a game on his cellphone, saw what appeared to be a live video feed of the upstairs bathroom. After seeing the feed, the girl -- who officials said previously viewed Martinov as an uncle-type figure -- checked the upstairs bathroom and spotted what appeared to be an iPhone charging dock aimed at the toilet and shower, which she believed held a hidden recording device. She contacted her mother and left the home with a relative before law enforcement was notified and obtained search warrants for Martinov's home and vehicle. Authorities say officers found an iPhone lightning smart charger dock containing a hidden camera inside Martinov's car during the search. Seized digital devices allegedly yielded dozens of videos of minors -- including a child as young as 7 -- using a bathroom, with some events recorded from multiple angles, along with child sexual abuse material found on an Apple computer and other devices. Martinov was arrested on Nov. 12. What we don't know: The total number of minors depicted in the seized recordings are unknown, and the indictment does not specify every location where the recordings were made. What's next: If convicted, Martinov faces a mandatory minimum sentence of 15 years and a statutory maximum of 30 years in federal prison.",
-      "url": "https://www.fox5dc.com/news/long-time-teacher-accused-installing-hidden-bathroom-cameras",
-      "source": "FOX 5 DC",
+      "url": "https://www.fox9.com/news/long-time-teacher-accused-installing-hidden-bathroom-cameras",
+      "source": "FOX 9 Minneapolis-St. Paul",
       "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/1218_bathroom-shots.jpg?ve=1&tl=1",
       "publishedAt": "2026-12-18T00:00:00Z",
       "category": "Hidden Cameras in Public Spaces",
@@ -80,8 +80,8 @@
       "provider": "NewsAPI.ai",
       "title": "Long-time teacher accused of installing hidden bathroom cameras to record children",
       "description": "The Brief * A Southern California man has been indicted on federal charges alleging he used hidden bathroom cameras to record children. * He faces five counts of production and two counts of possession of child pornography following an investigation tied to a July 2024 incident in Port Hueneme. * It's unclear how many victims were recorded or where all recordings were made beyond the dozens of bathroom videos and devices cited in the indictment. A Southern California man has been charged with five counts of child pornography and two counts of possession of child pornography over allegations he installed hidden cameras in bathrooms to record minors, according to the Justice Department. What we know: Court documents state 56-year-old Jeffrey Aaron Martinov of Hillsborough is a former long-time Southern California middle and high school teacher and tutor who has also worked as a trampoline park manager and a youth Scrabble coach. Investigators say the case came to light in July 2024 after a 13-year-old girl visited Martinov at his then-home in Port Hueneme and, while playing a game on his cellphone, saw what appeared to be a live video feed of the upstairs bathroom. After seeing the feed, the girl -- who officials said previously viewed Martinov as an uncle-type figure -- checked the upstairs bathroom and spotted what appeared to be an iPhone charging dock aimed at the toilet and shower, which she believed held a hidden recording device. She contacted her mother and left the home with a relative before law enforcement was notified and obtained search warrants for Martinov's home and vehicle. Authorities say officers found an iPhone lightning smart charger dock containing a hidden camera inside Martinov's car during the search. Seized digital devices allegedly yielded dozens of videos of minors -- including a child as young as 7 -- using a bathroom, with some events recorded from multiple angles, along with child sexual abuse material found on an Apple computer and other devices. Martinov was arrested on Nov. 12. What we don't know: The total number of minors depicted in the seized recordings are unknown, and the indictment does not specify every location where the recordings were made. What's next: If convicted, Martinov faces a mandatory minimum sentence of 15 years and a statutory maximum of 30 years in federal prison.",
-      "url": "https://www.fox7austin.com/news/long-time-teacher-accused-installing-hidden-bathroom-cameras",
-      "source": "FOX 7 Austin",
+      "url": "https://www.fox5dc.com/news/long-time-teacher-accused-installing-hidden-bathroom-cameras",
+      "source": "FOX 5 DC",
       "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/1218_bathroom-shots.jpg?ve=1&tl=1",
       "publishedAt": "2026-12-18T00:00:00Z",
       "category": "Hidden Cameras in Public Spaces",
