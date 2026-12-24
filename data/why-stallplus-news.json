@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:39:03.029Z",
+  "updatedAt": "2026-12-24T18:17:16.403Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -12,8 +12,8 @@
   },
   "reviewSummary": {
     "published": 2,
-    "pending": 0,
-    "rejected": 68,
+    "pending": 2,
+    "rejected": 63,
     "carriedForward": 2
   },
   "categoryCounts": [
@@ -99,5 +99,50 @@
       "stallplusAngle": "Hidden camera stories raise restroom privacy expectations. \"Long-time teacher accused of installing hidden bathroom cameras to record children\" supports additional sightline protection messaging without claiming surveillance detection or guaranteed prevention."
     }
   ],
-  "pendingReview": []
+  "pendingReview": [
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Hidden Camera Found at Famous Daejeon Motel\"... Hotel Says Checks of All Rooms Found No Issues - The Asia Business Daily",
+      "description": "Posts claiming a hidden camera was found in a room spread on social media The lodging company named in the posts says it will take civil and criminal legal action Amid controversy over claims that a hidden camera was found at a lodging establishment in Daejeon, the hotel concerned said it had inspected every room at the branch identified in the claims and found no issues. It said that a search of every room at its eight locations in the Yongjeon area found no illegal recording devices, following recent allegations that hidden cameras had been installed at hotels in Yongjeon, Daejeon. Screenshot from A Hotel's website and Threads. View original image On Dec. 24, Hotel A, located in Daejeon, said it had inspected every room at its eight branches in the Yongjeon area from Dec. 16 to 19 for illicit recording devices and eavesdropping equipment, in response to allegations that hidden cameras had been installed at a branch in Yongjeon, Dong-gu, Daejeon. The hotel said, \"After commissioning a company specializing in detecting illegal eavesdropping equipment to conduct inspections, we found no issues in any of the inspection categories, including wired and wireless hidden cameras, illegal wireless eavesdropping devices, and infrared, laser, and visible-light eavesdropping. No illegally installed recording or eavesdropping equipment was found.\" It added, \"Checks at each branch found no illicit recording devices mentioned in the post, and we had received no customer reports or police inquiries related to them. Earlier, on Dec. 3, a post on the social media platform Threads claimed, \"An acquaintance of mine stayed at a motel in Yongjeon-dong, Dong-gu, Daejeon, and a hidden camera was found in the room.\" The post claimed that the camera had been connected to a set-top box above the room's television. The author, identified as A, wrote, \"My acquaintance said they had some expectations because it was a branded motel, but the room was in poor condition. There was a lot of body hair in the corners of the bed and in the bathroom, and even leftover drinking water had been left there.\" A added, \"A report has been filed, and the hidden camera has been sent to a forensic investigation team. We are waiting for the forensic analysis.\" The post continued, \"What kind of world do we live in for something like this to happen in a hotel room?\" It added, \"The more I think about how long it had been there, who installed it, and what might happen to the people who used that room during that time, the more horrifying it feels.\" Controversy spread after comments on the post claimed that the lodging establishment in question was Hotel A. In response, the hotel said, \"We have secured materials concerning the circumstances surrounding the creation and dissemination of the post.\" It added, \"If we confirm that someone created a false post or deliberately spread it, harming the reputation and business of our company and individual branches, we plan to take civil and criminal legal action.\" Hot Picks Today \"Two Spend 500,000 Won in a Flash, Yet Wait Two Hours?\" ... 'Dreamland' Shunned by Kids and Foreign Tourists The hotel added, \"We will continue to do our utmost to conduct safety inspections and manage our facilities so that our customers can use them with peace of mind.\" This content was produced with the assistance of AI translation services.",
+      "url": "https://view.asiae.co.kr/en/article/2026122417175483925",
+      "source": "아시아경제",
+      "image": "https://cphoto.asiae.co.kr/listimglink/1/2026122417092558484_1798099765.jpg",
+      "publishedAt": "2026-12-24T08:19:09Z",
+      "category": "Hidden Cameras in Public Spaces",
+      "categoryId": "hidden-cameras",
+      "priority": 3,
+      "confidence": 60,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (2 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (2 terms), category terms (1), primary topic in title, published within 7 days). \"Hidden Camera Found at Famous Daejeon Motel\"... Hotel Says Checks of All Rooms Found No Issues - The Asia Business Daily\" may fit Hidden Cameras in Public Spaces if restroom context is confirmed.",
+      "flaggedAt": "2026-12-24T18:17:16.403Z"
+    },
+    {
+      "provider": "NewsAPI.ai",
+      "title": "Spanaway Lake Teacher Sentenced in Voyeurism Case",
+      "description": "Christian Dale Williams, 50, was sentenced to seven years in prison after pleading guilty to two counts of first-degree voyeurism, second-degree possession of depictions of minors engaged in sexually explicit conduct, and third-degree child molestation. The case involved hidden-camera recordings made in his home and inappropriate touching of six students while he taught computer science at Spanaway Lake High School. Pierce County Superior Court Judge Michael Schwartz imposed the sentence on Dec. 18, near the top of the standard range of roughly five to seven years and nearly two years more than prosecutors and the defense jointly recommended, according to The News Tribune. Williams had no criminal history before the case, the paper reported. Court documents say the offenses occurred in 2023 and 2024 while Williams was teaching in the Bethel School District, which had employed him since 2015. A Hidden Camera Uncovered at Home The News Tribune reported that Williams used a hidden camera in his Lake Tapps home to record family members and friends, including his two minor stepdaughters, their friends, his then-wife and two other relatives. One of the relatives was 5 years old. The paper reported that Williams' wife called 911 on Aug. 23, 2024, after her 14-year-old and 11-year-old daughters found a nanny camera charging in the bathroom. The KOMO article linked here concerns a separate Pierce County case involving former teacher Jordan Henderson, not Williams, and does not establish a different discovery date for Williams' camera. The News Tribune's account gives Aug. 23, 2024, as the date Williams' wife called 911. Hundreds of Thousands of Images Recovered Detectives recovered more than 290,000 images and 97 videos from the camera's storage card, The News Tribune reported, though investigators said most appeared to be duplicates. One video showed a friend of one of Williams' stepdaughters getting undressed in a guest room. Investigators arrested Williams in his classroom at Spanaway Lake High School in September 2024. He was placed on administrative leave as the case proceeded, and his teaching career ended that December. The case also involved allegations of sexual contact with students. Prosecutors initially accused Williams of voyeurism and possessing child pornography, then filed additional charges in February alleging that he had touched students, largely on their thighs, according to the Pierce County Prosecutor's Office. A Victim's Account to the Court In a victim-impact statement, one of the six students said she was 14 when Williams touched her and that the experience affected her emotionally and mentally and broke her trust. Her mother told the court that Williams had groomed and manipulated her daughter, according to The News Tribune. \"I did not think anything of it until she told me that one day she was wearing shorts, and he squeezed her thigh,\" the mother wrote, according to the same account. Sentencing Terms and Legal Requirements Judge Schwartz ordered Williams to complete a psychosexual evaluation and any follow-up treatment, and he imposed restrictions on Williams' access to electronics. Williams' convictions also require him to register as a sex offender. Under Washington state law, adults convicted of sex offenses must register with the county sheriff and provide information including their name, residential address, date and place of birth, and employment and conviction details. Separately, state statute classifies second-degree possession of depictions of a minor engaged in sexually explicit conduct as a class B felony, with each incident of possession constituting its own offense. Washington's Educator-Conduct Standards For state guidance on educator boundaries, the Washington Office of Superintendent of Public Instruction says the state's Code of Professional Conduct identifies physical abuse or sexual misconduct, as well as inappropriate relationships or communication with students, as conduct that may violate the code. The cited guidance identifies conduct standards but does not specify district reporting requirements. Another Pierce County Case Draws Comparison Williams' case follows another Pierce County teacher-abuse sentencing earlier this year. Former elementary school teacher Jordan Henderson was sentenced in May to 66 years to life in prison after being found guilty in January of 12 counts of child molestation involving four female students younger than 12, according to KOMO News. Henderson's defense had argued that sentence was excessive and asked the judge for a maximum of 16.5 years instead.",
+      "url": "https://hoodline.com/2026/12/spanaway-teacher-gets-7-years-after-hidden-camera-student-molestation-case/",
+      "source": "Hoodline",
+      "image": "https://img.hoodline.com/2026/12/spanaway-teacher-gets-7-years-after-hidden-camera-student-molestation-case.webp",
+      "publishedAt": "2026-12-23T21:36:17Z",
+      "category": "Bathroom Peeping / Voyeurism Incidents",
+      "categoryId": "bathroom-peeping",
+      "priority": 1,
+      "confidence": 45,
+      "confidenceLabel": "medium",
+      "matchReasons": [
+        "restroom context (1 terms)",
+        "category terms (1)",
+        "primary topic in title",
+        "published within 7 days"
+      ],
+      "stallplusAngle": "Flagged for review (restroom context (1 terms), category terms (1), primary topic in title, published within 7 days). \"Spanaway Lake Teacher Sentenced in Voyeurism Case\" may fit Bathroom Peeping / Voyeurism Incidents if restroom context is confirmed.",
+      "flaggedAt": "2026-12-24T18:17:16.403Z"
+    }
+  ]
 }
