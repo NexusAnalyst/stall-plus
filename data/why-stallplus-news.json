@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:18:36.230Z",
+  "updatedAt": "2026-12-26T17:17:49.367Z",
   "generatedBy": "scripts/update-news.mjs",
   "note": "News is categorized for StallPlus messaging. Hidden camera and safety stories should be framed as additional privacy protection, not guaranteed prevention.",
   "providerStatus": {
@@ -13,7 +13,7 @@
   "reviewSummary": {
     "published": 0,
     "pending": 1,
-    "rejected": 64,
+    "rejected": 63,
     "carriedForward": 0
   },
   "categoryCounts": [
@@ -73,7 +73,7 @@
         "category terms (1)"
       ],
       "stallplusAngle": "Flagged for review (restroom context (4 terms), category terms (1)). \"How to Use Fewer Paper Towels\" may fit Return-to-Office Workplace Privacy if restroom context is confirmed.",
-      "flaggedAt": "2026-12-25T18:18:36.230Z"
+      "flaggedAt": "2026-12-26T17:17:49.367Z"
     }
   ]
 }
